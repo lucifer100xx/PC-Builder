@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "images": {
+    "cpu-amd-ryzen-5-5600x": {
+      "component_id": "cpu-amd-ryzen-5-5600x",
+      "approved": true,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/AMD_Ryzen_5_5600X.jpg/500px-AMD_Ryzen_5_5600X.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:AMD_Ryzen_5_5600X.jpg",
+      "credit": "Phiarc — CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Wikimedia thumbnail converted to WebP; original license preserved",
+      "local_url": "assets/products/cpu-amd-ryzen-5-5600x.webp"
+    },
+    "cpu-amd-ryzen-7-5800x": {
+      "component_id": "cpu-amd-ryzen-7-5800x",
+      "approved": true,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/AMD_Ryzen_7_5800X_19339.jpg/500px-AMD_Ryzen_7_5800X_19339.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:AMD_Ryzen_7_5800X_19339.jpg",
+      "credit": "Michael Wolf, Penig — CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Wikimedia thumbnail converted to WebP; original license preserved",
+      "local_url": "assets/products/cpu-amd-ryzen-7-5800x.webp"
+    },
+    "cpu-intel-core-i5-13600k": {
+      "component_id": "cpu-intel-core-i5-13600k",
+      "approved": true,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Intel_Core_i5_13600K.jpg/500px-Intel_Core_i5_13600K.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Intel_Core_i5_13600K.jpg",
+      "credit": "4300streetcar — CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Wikimedia thumbnail converted to WebP; original license preserved",
+      "local_url": "assets/products/cpu-intel-core-i5-13600k.webp"
+    },
+    "cpu-amd-ryzen-5-3400g": {
+      "component_id": "cpu-amd-ryzen-5-3400g",
+      "approved": true,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/AMD_Ryzen_5_3400G.jpg/500px-AMD_Ryzen_5_3400G.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:AMD_Ryzen_5_3400G.jpg",
+      "credit": "Phiarc — CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Wikimedia thumbnail converted to WebP; original license preserved",
+      "local_url": "assets/products/cpu-amd-ryzen-5-3400g.webp"
+    }
+  }
+}

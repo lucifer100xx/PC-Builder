@@ -32,3 +32,9 @@ const byId=Object.fromEntries(norm.rows.map(c=>[c.id,c]));
 assert.equal(C.decodeBuild('case:case-valuetop-v200@PQS',byId,norm.aliases).case.component.name,alias.find(c=>c.offers.some(o=>o.shop==='PQS')).name);
 assert.deepEqual(C.decodeBuild('case:case-thermaltake-arcus-380-tg-mid-tower@UCC',byId,norm.aliases),{});
 console.log('Collision and legacy share safety assertions passed.');
+
+const bundleFixture=[{id:'x',name:'CPU',offers:[{bundle:true,price:80,stock_label:'in'},{bundle:true,price:70,stock_label:'unknown'},{bundle:true,price:1,stock_label:'out'},{bundle:true,price:0,stock_label:'in'},{bundle:false,price:100,stock_label:'in'}]}];
+const bundleResults=require('../js/intelligence.js').bundleOffers(bundleFixture);
+require('node:assert/strict').deepEqual(bundleResults.map(x=>x.o.price),[80,70]);
+require('node:assert/strict').deepEqual(require('../js/intelligence.js').bundleOffers(bundleFixture,true).map(x=>x.o.price),[80]);
+console.log('Verified conditional bundle ranking and stock filtering.');

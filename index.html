@@ -50,17 +50,21 @@
     </label>
     <section id="market-overview" class="market-overview" aria-label="Market overview" aria-live="polite"><div class="market-title"><div><div class="eyebrow">BANGLADESH PC MARKET</div><h2>Today’s market</h2><p class="muted">Loading latest price index...</p></div></div><div class="market-stats skeleton-block"></div></section>
 <div id="market-deal"></div>
+
 <div class="explore-heading"><div><div class="eyebrow">COMPONENT CATALOG</div><h2>Explore parts</h2></div><button class="btn ghost" id="filter-open">Filters</button></div>
 <nav id="chips" class="chips" aria-label="Categories"></nav>
+<div class="catalog-quick-filters"><button type="button" class="chip bundle-filter" id="bundle-only" aria-pressed="false">PC bundle offers</button><span class="hint">Browse conditional deals separately</span></div>
     <p id="counts" class="counts" aria-live="polite"></p>
 
     <div id="featured"></div>
+    <section id="bundle-discovery" aria-label="PC bundle offers" hidden></section>
     <div id="build-summary"></div>
 <div id="sticky-build" class="sticky-build" hidden></div>
 
     <div class="list-head">
       <h2 id="list-title">সব Components</h2>
       <div class="list-tools">
+        
         <label class="check"><input type="checkbox" id="instock-only"> শুধু In stock</label>
         <select id="sort" aria-label="Sort">
           <option value="cheapest">Cheapest first</option>
@@ -171,6 +175,7 @@
     <div id="detail-body"></div>
   </section>
 </main>
+<div id="build-toast" class="build-toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
 
 <footer class="zcfoot"><a class="zcbrand" href="https://zeroconflict.tech" target="_blank" rel="noopener"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect width="28" height="28" rx="7" fill="#111"/><path d="M8.5 8.5h11l-11 11h11" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A Zero Conflict product</span></a><div class="zcother"><span>Our other products</span><nav aria-label="Our other products"><a href="https://busbondhu.zerostudio.tech" target="_blank" rel="noopener">BusBondhu</a><a href="https://techunlock.tech" target="_blank" rel="noopener">TechUnlock</a><a href="https://bazardam.zerostudio.tech" target="_blank" rel="noopener">BazarDam</a><a href="https://researchdesk.zerostudio.tech" target="_blank" rel="noopener">ResearchDesk</a><a href="https://zerostudio.tech" target="_blank" rel="noopener">Explore our more products</a></nav></div></footer>
 

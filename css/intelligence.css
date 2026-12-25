@@ -7,3 +7,37 @@ html{scroll-behavior:smooth}body{font-size:15px;overflow-x:clip}.topbar,main,.zc
 @media(max-width:360px){.topbar,main{padding-left:11px;padding-right:11px}.tagline{display:none}.market-title h2{font-size:25px}.market-actions .btn{font-size:12px}.mini-actions button{font-size:11px}.mini .comp-name{font-size:14px}.mini .product-art,.mini .iconbox{width:58px;height:58px}.offer{padding-left:8px;padding-right:8px}.offer .shop{flex-basis:45%}.stat-card{padding:10px}.stat-card strong{font-size:22px}.detail-card .comp-name{font-size:17px}.history-stats{grid-template-columns:1fr}.chips{margin-left:-11px;margin-right:-11px;padding-left:11px;padding-right:11px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{.bottomnav,.header-actions,.sticky-build,.build-controls,.btn,.zcfoot,#share-msg{display:none!important}body{padding:0;background:#fff;color:#111}.card{box-shadow:none;break-inside:avoid}.view{animation:none}main{padding:0}.slot select{border:0}}
+
+/* V2.1: seller-aware quick adds and conditional bundle discovery. */
+#bundle-discovery{margin:18px 0 24px;padding:16px;background:linear-gradient(125deg,var(--soft),var(--card));border:1px solid var(--border);border-radius:var(--radius)}
+.bundle-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.bundle-heading h2{margin:4px 0;font-size:22px;letter-spacing:-.5px}
+.bundle-heading p{margin:4px 0;font-size:12px;color:var(--grey);line-height:1.5}
+.bundle-heading .btn{white-space:nowrap;flex:none}
+.bundle-count{display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 6px;vertical-align:middle;font-size:14px;color:var(--green);background:var(--card);border:1px solid var(--border);border-radius:10px}
+.bundle-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.bundle-card{background:var(--card);padding:14px;border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow);min-width:0;display:flex;flex-direction:column;gap:9px;transition:transform .22s ease,box-shadow .22s ease;animation:cardReveal .3s cubic-bezier(.2,.7,.25,1) both}
+.bundle-card:nth-child(2){animation-delay:45ms}.bundle-card:nth-child(3){animation-delay:90ms}
+.bundle-top,.bundle-part{display:flex;justify-content:space-between;align-items:center;gap:8px;min-width:0}
+.bundle-part{justify-content:flex-start;align-items:flex-start}
+.bundle-part .product-art,.bundle-part .iconbox{width:58px;height:58px}
+.bundle-part>div{min-width:0}.bundle-part p{margin:4px 0;font-size:12px}
+.bundle-name{padding:0;text-align:left;font-weight:800;background:none;color:var(--ink);overflow-wrap:anywhere;font-size:14px;line-height:1.45}
+.bundle-name:hover{text-decoration:underline}.bundle-badge{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--amber);color:var(--amber);background:var(--card);border-radius:6px;padding:4px 7px;font-size:11px;font-weight:800;line-height:1.3}
+.bundle-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:7px}.bundle-price strong{font-size:24px;color:var(--ink);letter-spacing:-.5px}.bundle-price span,.bundle-note,.bundle-terms{font-size:11px;color:var(--grey);line-height:1.5}.bundle-note{margin:0}.bundle-terms{margin:3px 0 7px 20px;color:var(--amber)}.bundle-offer-row{border-left:3px solid var(--amber);background:var(--soft)}
+.bundle-actions{display:flex;gap:8px;margin-top:auto;flex-wrap:wrap}.bundle-actions .btn{flex:1;white-space:nowrap;font-size:12px;text-align:center;display:inline-flex;justify-content:center;align-items:center;text-decoration:none;padding:8px}
+.bundle-filter[aria-pressed=true]{background:var(--forest);color:#fff;border-color:var(--forest)}
+.search-feature{animation:cardReveal .28s ease both}.search-feature-actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.search-feature-actions>.btn{flex:1}
+.quick-add:not(.is-added){font-weight:800}.mini-actions .quick-add:not(.is-added){color:#fff;background:var(--forest);border-color:var(--forest)}
+.quick-add.is-added,.quick-add:disabled{color:var(--green);background:var(--soft);border-color:var(--border);cursor:default;opacity:1}
+.build-toast{position:fixed;z-index:80;bottom:90px;right:20px;max-width:min(440px,calc(100% - 24px));display:flex;align-items:center;gap:10px;padding:12px;border:1px solid var(--green);border-radius:13px;background:var(--card);color:var(--ink);box-shadow:0 8px 30px #17362130;animation:toastIn .25s cubic-bezier(.2,.7,.25,1) both}
+.build-toast>div{min-width:0;flex:1}.build-toast strong,.build-toast small{display:block;overflow-wrap:anywhere}.build-toast small{font-size:11px;color:var(--grey);line-height:1.45}.build-toast button{font-size:12px;flex:none}.toast-check{color:var(--green);font-weight:900;font-size:20px;background:var(--soft);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:none}
+#list>.mini:nth-child(-n+6){animation:cardReveal .22s ease-out both}#list>.mini:nth-child(2){animation-delay:25ms}#list>.mini:nth-child(3){animation-delay:50ms}
+@keyframes cardReveal{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}@keyframes toastIn{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(hover:hover){.bundle-card:hover{transform:translateY(-3px);box-shadow:0 8px 22px #203b2319}.quick-add:hover:not(:disabled){filter:brightness(1.08)}}
+@media(max-width:850px){.bundle-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){#bundle-discovery{padding:12px}.bundle-grid{grid-template-columns:1fr}.bundle-heading{align-items:flex-start}.bundle-heading h2{font-size:18px}.bundle-heading .btn{font-size:12px;padding:7px 9px}.bundle-heading p{font-size:11px}.build-toast{left:12px;right:12px;bottom:calc(148px + env(safe-area-inset-bottom));max-width:none}.search-feature .offer .add-btn{min-height:40px}.search-feature .offer{flex-wrap:wrap}.mini-actions .quick-add{white-space:normal;line-height:1.15}}
+@media(prefers-reduced-motion:reduce){.bundle-card,.search-feature,.build-toast,#list>.mini{animation:none!important;transition:none!important}}
+@media print{.build-toast{display:none!important}}
+.catalog-quick-filters{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:8px 0 4px}.catalog-quick-filters .chip{margin:0;min-height:36px}
+.build-toast strong{font-size:13px;line-height:1.3}.build-toast small:not(.toast-price){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.build-toast .toast-price{font-weight:700;color:var(--green)}

@@ -16,6 +16,10 @@ for(const f of ['js/config.js','js/core.js','js/intelligence.js','js/app.js'])w.
  assert.ok(!$('#list-empty').hidden===false);
  $('#search').value='Ryzen 5 5600X';$('#search').dispatchEvent(new w.Event('input',{bubbles:true}));await sleep(250);
  assert.ok($('#list-title').textContent.includes('Ryzen 5 5600X'));
+ assert.ok($('#featured [data-add]:not([disabled])'));
+ const qadd=$('#featured [data-add]:not([disabled])');const id=qadd.dataset.add;qadd.click();
+ assert.equal($('#view-home').hidden,false);assert.equal($('#search').value,'Ryzen 5 5600X');assert.ok($('#featured [data-add].is-added:disabled'));assert.ok($('#build-toast').textContent.includes('Added to your build'));
+ assert.ok(w.localStorage.getItem('pcbuilder-build').includes(id));
  const photo=$('#featured img')||$('#list img');assert.ok(photo&&photo.src.toLowerCase().includes('5600x'));
  $('#featured [data-detail]').click();assert.equal($('#view-detail').hidden,false);
  assert.ok($('#detail-body').textContent.includes('Price history'));
@@ -25,11 +29,16 @@ for(const f of ['js/config.js','js/core.js','js/intelligence.js','js/app.js'])w.
  assert.equal(JSON.parse(w.localStorage.getItem('pcbuilder-v2-favourites'))[0].target,20000);
  d.querySelector('.bottomnav [data-view=home]').click();
  $('#search').value='';$('#search').dispatchEvent(new w.Event('input',{bubbles:true}));await sleep(250);
+ assert.ok(!$('#bundle-discovery').hidden);assert.equal(d.querySelectorAll('.bundle-card').length,3);
+ $('#bundle-discovery [data-bundle-expand]').click();assert.equal(d.querySelectorAll('.bundle-card').length,10);assert.equal(d.querySelectorAll('.bundle-card [data-add]').length,0);
+ $('#bundle-only').click();assert.equal($('#bundle-only').getAttribute('aria-pressed'),'true');assert.equal(d.querySelectorAll('.bundle-card').length,10);
+ $('#instock-only').checked=true;$('#instock-only').dispatchEvent(new w.Event('change',{bubbles:true}));assert.equal(d.querySelectorAll('.bundle-card').length,7);
+ $('#instock-only').checked=false;$('#instock-only').dispatchEvent(new w.Event('change',{bubbles:true}));$('#bundle-only').click();
  const first=$('#list [data-spec]');first.click();d.querySelector('.bottomnav [data-view=compare]').click();
  assert.ok($('#spec-compare table'));d.querySelector('.bottomnav [data-view=home]').click();
  $('#filter-open').click();$('#min-price').value='1000';$('#max-price').value='2000';$('#filter-apply').click();
  assert.ok($('#filter-sheet').hidden);assert.ok(!$('#list-empty').hidden===false||$('#list').children.length>0);
- const build=$('#list [data-add]');assert.ok(build);build.click();assert.equal($('#view-build').hidden,false);assert.ok($('#build-totals').textContent.includes('Cheapest mix'));
+ const build=$('#list [data-add]:not([disabled])');assert.ok(build);build.click();assert.equal($('#view-build').hidden,false);assert.ok($('#build-totals').textContent.includes('Cheapest mix'));
  $('#build-name').value='Test build';$('#save-build').click();assert.equal(JSON.parse(w.localStorage.getItem('pcbuilder-v2-builds')).length,1);
  $('#theme-toggle').click();assert.equal(d.documentElement.dataset.theme,'dark');
  assert.equal(errors.length,0,errors.map(x=>x.message).join('\n'));console.log('DOM flow passed: boot, search/image, details/history, save/target, compare, filter, build, save build, theme.');

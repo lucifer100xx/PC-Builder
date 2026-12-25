@@ -27,7 +27,7 @@ const catLabel = id => (C.CATEGORIES.find(c => c.id === id) || {}).label || id;
 const state = {
   data: null, byId: {}, category: 'all', query: '', sort: 'shops',
   inStockOnly: false, shown: PAGE, selection: {}, pickerSlot: null, pickerShown: PAGE,
-  lastView: 'home', priceUpdates: [], updatesFilter: 'all', updatesQuery: '', brand: '', min: '', max: '', images: {}, favourites: [], savedBuilds: [], compareIds: [], budget: null, detailId: null, historyDays: 30, historyShop: '',
+  lastView: 'home', priceUpdates: [], updatesFilter: 'all', updatesQuery: '', brand: '', min: '', max: '', images: {}, favourites: [], savedBuilds: [], compareIds: [], budget: null, detailId: null, historyDays: 30, historyShop: '', bundleOnly: false, bundleExpanded: false,
 };
 
 /* ---------- build persistence / share ---------- */
@@ -53,7 +53,7 @@ function addToBuild(component, offer) {
   if (!C.SLOTS.includes(slot)||!C.cheapestOffer(component)) return;
   if (offer && !C.isEligible(offer)) return;
   state.selection[slot] = { component, offer: offer || C.cheapestOffer(component) };
-  saveBuild(); renderBuildSummary(); renderBuild();
+  saveBuild(); renderBuildSummary(); renderBuild(); return true;
 }
 
 /* ---------- offer rows (design card) ---------- */
@@ -63,7 +63,7 @@ function offerRow(o, component, isBest, detailed) {
   const badges = [
     isBest ? `<span class="best-tag">${C.confirmedInStock(o)?'BEST':'VERIFY'}</span>` : '',
     o.tray_box ? '<span class="badge warn">Tray</span>' : '',
-    o.bundle ? '<span class="badge warn">Bundle</span>' : '',
+    o.bundle ? '<span class="bundle-badge">PC bundle only</span>' : '',
   ].join('');
   const regular = o.regular_price && o.regular_price > o.price
     ? `<s>${taka(o.regular_price)}</s>` : '';
@@ -73,13 +73,13 @@ function offerRow(o, component, isBest, detailed) {
       ${age === null || age > 3 ? '<span class="fresh-tag">Price freshness: verify with store</span>' : ''}
       ${I.safeHttps(o.url) ? `<a href="${esc(I.safeHttps(o.url))}" target="_blank" rel="noopener nofollow">দোকানে দেখুন ↗</a>` : ''}
     </div>` : '';
-  return `<div class="offer ${isBest ? 'best' : ''} ${stock ? '' : 'oos'}">
+  return `<div class="offer ${isBest ? 'best' : ''} ${stock ? '' : 'oos'} ${o.bundle?'bundle-offer-row':''}">
       <span class="stock-dot ${stock ? '' : 'out'}"></span>
       <span class="shop">${esc(o.shop)}${badges}</span>
       <span class="stock">${o.stock_label === 'preorder' ? 'Pre-order' : C.confirmedInStock(o) ? 'In stock' : stock ? 'Stock যাচাই করুন' : 'Out of stock'}</span>
       <span class="price">${regular}${taka(o.price)}</span>
-      ${detailed && C.isEligible(o) ? `<button class="add-btn" data-add="${esc(component.id)}" data-shop="${esc(o.shop)}">Build-এ নিন</button>` : ''}
-    </div>${meta}`;
+      ${detailed && C.isEligible(o) ? addButton(component,o,'add-btn') : ''}
+    </div>${o.bundle?' <p class="bundle-terms">Conditional component price · full PC purchase may be required. Excluded from build totals.</p>':''}${meta}`;
 }
 function offersHtml(component, limit, detailed) {
   const sorted = C.sortOffers(component.offers);
@@ -93,19 +93,37 @@ function specLine(c) {
     s.wattage ? s.wattage + 'W' : '']
     .filter(Boolean).join(' · ') || catLabel(c.category);
 }
+function addButton(c,o,cls=''){
+  if(!o||!C.isEligible(o))return '';
+  const chosen=state.selection[c.category];
+  const selected=chosen?.component.id===c.id&&chosen?.offer?.shop===o.shop;
+  return `<button type="button" class="${cls} quick-add ${selected?'is-added':''}" data-add="${esc(c.id)}" data-shop="${esc(o.shop)}" ${selected?'disabled':''} aria-label="${selected?'Added to build':'Add to build'}: ${esc(c.name)} at ${esc(o.shop)}">${selected?'✓ Added':'+ Add to build'}</button>`;
+}
+let toastTimer;
+function buildFeedback(c,o){
+  const toast=$('#build-toast');clearTimeout(toastTimer);
+  toast.innerHTML=`<span class="toast-check" aria-hidden="true">✓</span><div><strong>Added to your build</strong><small title="${esc(c.name)}">${esc(c.name)}</small><small class="toast-price">${taka(o.price)} · ${esc(o.shop)}</small></div><button class="btn ghost" data-goto="build">View build</button>`;
+  toast.hidden=false;toastTimer=setTimeout(()=>{toast.hidden=true},5000);
+}
+function bundleBadge(c){
+  const n=I.bundleOffers([c]).length;
+  return n?`<span class="bundle-badge">${n} PC bundle offer${n===1?'':'s'}</span>`:'';
+}
 function featuredCard(c) {
-  const cheap = C.cheapestPrice(c);
-  return `<article class="card featured">
+  const offer=C.cheapestOffer(c), cheap=C.cheapestPrice(c);
+  return `<article class="card featured search-feature">
     <div class="comp-head">${art(c)}
       <div>
         <h2 class="comp-name">${esc(c.name)}</h2>
         <p class="comp-sub">${esc(specLine(c))}</p>
         ${cheap != null
-          ? `<span class="cheapest-pill">Cheapest ${taka(cheap)}</span>`
-          : '<span class="cheapest-pill none">In stock নেই</span>'}
+          ? `<span class="cheapest-pill">${C.confirmedInStock(offer)?'Best stand-alone':'Verify stock'} ${taka(cheap)}</span>`
+          : '<span class="cheapest-pill none">No stand-alone offer</span>'}
+        ${bundleBadge(c)}
       </div>
     </div>
-    ${offersHtml(c, 5, false)}
+    <div class="search-feature-actions">${addButton(c,offer,'btn black')}<button class="btn ghost" data-detail="${esc(c.id)}">Compare all shops</button></div>
+    ${offersHtml(c, 5, true)}
     <div style="text-align:center;margin-top:10px"><button class="link-btn" data-detail="${esc(c.id)}">সব দোকানের দাম দেখুন (${(c.offers || []).length}টি) →</button></div>
   </article>`;
 }
@@ -120,16 +138,23 @@ function miniCard(c) {
     </span></button><div class="mini-foot">
       ${cheap ? `<span class="cheapest-pill" style="margin:0">${C.confirmedInStock(cheap)?'Best price':'Verify stock'} ${taka(cheap.price)}</span>`
               : '<span class="cheapest-pill none" style="margin:0">No eligible offer</span>'}
+      ${bundleBadge(c)}
       <span class="shops">${inStockShops}/${(c.offers || []).length} in stock</span>
       ${cheap && (I.ageDays(cheap.checked_at,todayDhaka())===null||I.ageDays(cheap.checked_at,todayDhaka())>3)?'<span class="fresh-tag">Verify price</span>':''}
-    </div><div class="mini-actions"><button data-fav="${esc(c.id)}" aria-pressed="${saved}">${saved?'Saved':'♡ Save'}</button><button data-spec="${esc(c.id)}" aria-pressed="${compared}">${compared?'Added':'Compare'}</button>${cheap?`<button data-add="${esc(c.id)}" data-shop="${esc(cheap.shop)}">+ Build</button>`:''}</div></article>`;
+    </div><div class="mini-actions"><button data-fav="${esc(c.id)}" aria-pressed="${saved}">${saved?'Saved':'♡ Save'}</button><button data-spec="${esc(c.id)}" aria-pressed="${compared}">${compared?'Added':'Compare'}</button>${addButton(c,cheap)}</div></article>`;
 }
 /* ---------- home ---------- */
 function currentList() {
-  return I.priceFilter(C.filterComponents(state.data.components, {
+  const list=C.filterComponents(state.data.components, {
     category: state.category, query: state.query,
-    sort: state.sort, inStockOnly: state.inStockOnly,
-  }),state,C.cheapestPrice);
+    sort: state.sort, inStockOnly: state.inStockOnly&&!state.bundleOnly,
+  });
+  if(!state.bundleOnly)return I.priceFilter(list,state,C.cheapestPrice);
+  const offerMatches=o=>(state.min===''||o.price>=Number(state.min))&&(state.max===''||o.price<=Number(state.max));
+  const price=c=>{const rows=I.bundleOffers([c],state.inStockOnly).filter(x=>offerMatches(x.o));return rows.length?Math.min(...rows.map(x=>x.o.price)):null};
+  let result=I.priceFilter(list.filter(c=>price(c)!==null),{...state,min:'',max:''},price);
+  if(state.sort==='cheapest'||state.sort==='expensive')result.sort((a,b)=>(state.sort==='cheapest'?1:-1)*(price(a)-price(b)));
+  return result;
 }
 function renderChips() {
   const cats = [{ id: 'all', label: 'All' }, ...C.CATEGORIES];
@@ -145,11 +170,13 @@ function renderHome() {
   $('#counts').textContent =
     `${state.data.components.length.toLocaleString('en-IN')} components · ${state.data.shops.length} shops · ` +
     `${totalOffers.toLocaleString('en-IN')} prices${updated ? ' · updated ' + updated : ''}`;
-  const featured = state.query ? (list.find(c => C.cheapestOffer(c)) || list[0]) : null;
+  const featured = state.query&&!state.bundleOnly ? (list.find(c => C.cheapestOffer(c)) || list[0]) : null;
+  $('#bundle-only').setAttribute('aria-pressed',String(state.bundleOnly));
+  renderBundles(list);
   $('#featured').innerHTML = featured ? featuredCard(featured) : '';
   $('#list-title').textContent = state.query
     ? `“${state.query}” — ${list.length}টি পাওয়া গেছে`
-    : (state.category === 'all' ? 'সব Components' : catLabel(state.category));
+    : state.bundleOnly?'Components with PC bundle offers':(state.category === 'all' ? 'সব Components' : catLabel(state.category));
   const rest = list.filter(c => c !== featured);
   $('#list').innerHTML = rest.slice(0, state.shown).map(miniCard).join('');
   $('#list-empty').hidden = list.length > 0;
@@ -157,6 +184,15 @@ function renderHome() {
   more.hidden = rest.length <= state.shown;
   more.textContent = `আরো দেখুন (${rest.length - state.shown}টি বাকি)`;
   renderBuildSummary();
+}
+function renderBundles(list){
+ const root=$('#bundle-discovery');
+ const offers=I.bundleOffers(list,state.inStockOnly).filter(({o})=>!state.bundleOnly||((state.min===''||o.price>=Number(state.min))&&(state.max===''||o.price<=Number(state.max))));
+ root.hidden=!offers.length;
+ if(!offers.length){root.innerHTML='';return}
+ const shown=state.bundleExpanded||state.bundleOnly?offers:offers.slice(0,3);
+ root.innerHTML=`<div class="bundle-heading"><div><div class="eyebrow">CONDITIONAL DEALS</div><h2>PC Bundle Offers <span class="bundle-count">${offers.length}</span></h2><p>Special component prices with a full PC or qualifying purchase. Not stand-alone prices.</p></div>${!state.bundleOnly&&offers.length>3?`<button class="btn ghost" data-bundle-expand aria-expanded="${state.bundleExpanded}">${state.bundleExpanded?'Show less':'View all '+offers.length}</button>`:''}</div>
+ <div class="bundle-grid">${shown.map(({c,o})=>`<article class="bundle-card"><div class="bundle-top"><span class="bundle-badge">PC bundle only</span><span class="hint">${o.stock_label==='in'?'Listed in stock':'Verify stock'}</span></div><div class="bundle-part">${art(c)}<div><button class="bundle-name" data-detail="${esc(c.id)}">${esc(c.name)}</button><p class="muted">${esc(o.shop)} · ${esc(catLabel(c.category))}</p></div></div><div class="bundle-price"><strong>${taka(o.price)}</strong><span>Conditional price</span></div><p class="bundle-note">Checked ${esc(I.dateKey(o.checked_at)||'unknown')}. Confirm required parts and full package cost with seller.</p><div class="bundle-actions"><button class="btn ghost" data-detail="${esc(c.id)}">Compare prices</button>${I.safeHttps(o.url)?`<a class="btn black" href="${esc(I.safeHttps(o.url))}" target="_blank" rel="noopener nofollow">Shop offer ↗</a>`:''}</div></article>`).join('')}</div>`;
 }
 function renderReadyBuilds() {
   const tiers = C.readyBuilds(state.data.components);
@@ -260,7 +296,7 @@ function showDetail(id,keep=false) {
       ${cheap != null ? `<span class="cheapest-pill">Cheapest ${taka(cheap)}</span>`
                       : '<span class="cheapest-pill none">In stock নেই</span>'}</div>
     </div>
-    <div class="market-actions"><button class="btn ghost" data-fav="${esc(c.id)}">${state.favourites.some(x=>x.id===c.id)?'Remove saved':'♡ Save part'}</button><button class="btn ghost" data-spec="${esc(c.id)}">Select for specs comparison</button>${cheap!==null?`<button class="btn black" data-add="${esc(c.id)}" data-shop="${esc(C.cheapestOffer(c).shop)}">+ Add to build</button>`:''}</div>
+    <div class="market-actions"><button class="btn ghost" data-fav="${esc(c.id)}">${state.favourites.some(x=>x.id===c.id)?'Remove saved':'♡ Save part'}</button><button class="btn ghost" data-spec="${esc(c.id)}">Select for specs comparison</button>${addButton(c,C.cheapestOffer(c),'btn black')}</div>
     ${imageCredit(c)}${offersHtml(c, Infinity, true)}
     <p class="fineprint">সাজানো: confirmed in-stock সস্তা আগে (BEST badge), তারপর stock-যাচাই-বাকি, out-of-stock সবার শেষে। Tray মানে box/cooler ছাড়া processor — warranty যাচাই করুন।</p>
   </article>`+historyCard(c);
@@ -346,7 +382,8 @@ function switchView(name) {
   document.querySelectorAll('.bottomnav button').forEach(b =>
     b.classList.toggle('active', b.dataset.view === (name === 'detail' ? state.lastView : name)));
   window.scrollTo({ top: 0 });
-  if (name === 'build') renderBuild();
+  if (name === 'home') renderHome();
+  if (name === 'build') {$('#build-toast').hidden=true;renderBuild();}
   if (name === 'compare') renderCompare($('#compare-search').value);
   if (name === 'updates') renderUpdates();
   if (name === 'profile') renderSaved();
@@ -450,11 +487,12 @@ function bind() {
   $('#search').addEventListener('input', e => {
     clearTimeout(debounce);
     debounce = setTimeout(() => {
-      state.query = e.target.value.trim(); state.shown = PAGE;
+      state.query = e.target.value.trim(); state.shown = PAGE; state.bundleExpanded=false;
       if (state.query) state.category = 'all';
       renderHome();
     }, 150);
   });
+  $('#bundle-only').addEventListener('click',()=>{state.bundleOnly=!state.bundleOnly;state.bundleExpanded=false;state.shown=PAGE;renderHome()});
   $('#sort').addEventListener('change', e => { state.sort = e.target.value; state.shown = PAGE; renderHome(); });
   $('#instock-only').addEventListener('change', e => { state.inStockOnly = e.target.checked; state.shown = PAGE; renderHome(); });
   $('#load-more').addEventListener('click', () => { state.shown += PAGE; renderHome(); });
@@ -485,6 +523,7 @@ function bind() {
   });
   document.addEventListener('click', e => {
     if(!state.data)return;
+    if(e.target.closest('[data-bundle-expand]')){state.bundleExpanded=!state.bundleExpanded;renderBundles(currentList());$('#bundle-discovery [data-bundle-expand]')?.focus();return}
     const detail = e.target.closest('[data-detail]');
     if (detail) return showDetail(detail.dataset.detail);
     const goto = e.target.closest('[data-goto]');
@@ -500,8 +539,24 @@ function bind() {
     if (add) {
       const c = state.byId[add.dataset.add];
       if(!c)return;
-      addToBuild(c, (c.offers || []).find(o => o.shop === add.dataset.shop));
-      switchView('build'); return;
+      const offer=(c.offers||[]).find(o=>o.shop===add.dataset.shop&&C.isEligible(o));
+      if(!offer||!C.SLOTS.includes(c.category))return;
+      const existing=state.selection[c.category];
+      if(existing&&existing.component.id!==c.id&&!confirm('Replace '+existing.component.name+' with '+c.name+'?'))return;
+      const known=C.checkCompatibility({...buildComponents(),[c.category]:c});
+      if(!known.ok&&!confirm('Known compatibility conflict. Add anyway for comparison?'))return;
+      if(!addToBuild(c,offer))return;
+      if(!$('#view-home').hidden&&(state.query||state.bundleOnly)){
+        // Keep browse/search state and scroll; refresh selection labels in place.
+        document.querySelectorAll('[data-add]').forEach(b=>{
+          const item=state.byId[b.dataset.add],chosen=item&&state.selection[item.category];
+          if(!b.classList.contains('quick-add')||!item)return;
+          const added=chosen?.component.id===item.id&&chosen?.offer?.shop===b.dataset.shop;
+          b.disabled=added;b.classList.toggle('is-added',added);b.textContent=added?'✓ Added':'+ Add to build';b.setAttribute('aria-label',(added?'Added to build: ':'Add to build: ')+item.name+' at '+b.dataset.shop);
+        });
+        buildFeedback(c,offer);
+      }else{switchView('build')}
+      return;
     }
     const remove = e.target.closest('[data-remove]');
     if (remove) {
@@ -583,7 +638,7 @@ function art(c){
 }
 function imageCredit(c){const im=I.allowedImage(state.images[c.id]||c.image,c.id);return im?`<a class="source-credit" href="${esc(im.source)}" target="_blank" rel="noopener noreferrer">Photo source: ${esc(im.credit)}</a><a class="source-credit" href="${esc(im.license)}" target="_blank" rel="noopener noreferrer">License</a><span class="source-credit">${esc(im.changes)}</span>`:'<span class="source-credit">Exact-model photo not available. Category illustration only.</span>'}
 function renderMarket(){
-  const filtered=state.query||state.category!=='all'||state.brand||state.min||state.max||state.inStockOnly;
+  const filtered=state.bundleOnly||state.query||state.category!=='all'||state.brand||state.min||state.max||state.inStockOnly;
   $('#market-overview').hidden=!!filtered;$('#market-deal').hidden=!!filtered;
   if(filtered)return;
   const today=todayDhaka(),last=I.dateKey(state.data.generated_at),m=I.marketStats(state.priceUpdates,last||today);

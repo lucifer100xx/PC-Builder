@@ -12,3 +12,8 @@ Base: 4f90c9eebeacd9a7d98fa19780d0777e28155e0e. Original 1,554 components, 2,109
 - Changes-only history isn't a full daily price series; no fabricated past data. Old entries lack bundle flags; new entries capture them. Real background alerts need a durable server/push service; local targets currently evaluated when opened.
 - Workload recommendations are estimates, not independently benchmarked. Clearance and power checks depend on available actual specs; verify incomplete fields.
 - Existing static site plus Supabase request intake does not support a secure full owner CMS without dedicated backend/auth. Original owner request management and read-only catalog QA retained. No new scrape/deploy scheduler, production deploy or DNS changes.
+
+## V2.1 — search and bundle discovery
+- Search result featured card and seller rows now offer direct Add to Build. Search stays open, selected seller and component update immediately, and a confirmation toast and sticky build summary show the result. Existing slot replacement and known compatibility conflicts require confirmation.
+- Visible PC Bundle Offers section and filter show seller-flagged conditional prices only; current snapshot has 10 listed offers (7 confirmed in stock, 3 stock unknown). Bundle prices are not standalone prices or eligible build totals; details and source shop links expose terms to verify. No new scraped data or invented savings.
+- Responsive animations and added states respect reduced-motion preference. DOM tests cover featured quick add, persistence, bundle expansion and confirmed-stock filtering. 61 core tests, V2 logic assertions and DOM checks pass. Browser flows passed at 320/390/1440px before final compact toast and filter placement polish; deployed site remains unchanged.

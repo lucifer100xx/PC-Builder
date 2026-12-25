@@ -1,0 +1,16 @@
+{
+  "name": "PC Builder — PC Components Price Index",
+  "short_name": "PC Builder",
+  "description": "বাংলাদেশে ১৩টি দোকানের PC parts-এর দাম compare করুন, compatibility check সহ build বানান।",
+  "lang": "bn",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f7f5",
+  "theme_color": "#111111",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

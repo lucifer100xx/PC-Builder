@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Static sitemap: single-page app, so one canonical URL.
+     NOTE for coordinator: if per-component SEO pages are added later,
+     generate entries here from data/components.json in tools/build_data.py. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://pcbuilder.zerostudio.tech/</loc>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>

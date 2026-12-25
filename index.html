@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PC Builder — বাংলাদেশে PC Parts-এর দাম Compare করুন | pcbuilder.zerostudio.tech</title>
+<meta name="description" content="PC Builder: Star Tech, Ryans, Techland সহ ১৪টি দোকানের CPU, GPU, RAM, SSD-র দাম এক জায়গায় compare করুন, compatibility check সহ নিজের PC build বানান।">
+<link rel="canonical" href="https://pcbuilder.zerostudio.tech/">
+<meta name="theme-color" content="#111111">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PC Builder">
+<meta property="og:title" content="PC Builder — PC Components Price Index, Bangladesh">
+<meta property="og:description" content="১৪টি দোকানের দাম compare করুন, cheapest mix-এ PC build বানান। Compatibility check সহ।">
+<meta property="og:url" content="https://pcbuilder.zerostudio.tech/">
+<meta property="og:image" content="https://pcbuilder.zerostudio.tech/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"PC Builder",
+ "url":"https://pcbuilder.zerostudio.tech/",
+ "description":"Bangladesh PC component price comparison across 14 shops with a compatibility-checked PC builder.",
+ "inLanguage":["bn","en"],
+ "publisher":{"@type":"Organization","name":"Zero Conflict","url":"https://zeroconflict.tech"},
+ "potentialAction":{"@type":"SearchAction","target":"https://pcbuilder.zerostudio.tech/?q={query}","query-input":"required name=query"}}
+</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">PC</div>
+    <div>
+      <h1>PC Builder</h1>
+      <p class="tagline">PC COMPONENTS · PRICE INDEX</p>
+    </div>
+  </div>
+  <span class="live-dot" title="দাম নিয়মিত update হয়" aria-hidden="true"></span>
+</header>
+
+<main id="app">
+  <!-- HOME -->
+  <section id="view-home" class="view">
+    <label class="searchbox">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <input id="search" type="search" placeholder="Search CPU, GPU, RAM..." autocomplete="off"
+             aria-label="Search components — processor, graphics card, memory লিখলেও চলবে">
+    </label>
+    <nav id="chips" class="chips" aria-label="Categories"></nav>
+    <p id="counts" class="counts" aria-live="polite"></p>
+
+    <div id="featured"></div>
+    <div id="build-summary"></div>
+
+    <div class="list-head">
+      <h2 id="list-title">সব Components</h2>
+      <div class="list-tools">
+        <label class="check"><input type="checkbox" id="instock-only"> শুধু In stock</label>
+        <select id="sort" aria-label="Sort">
+          <option value="cheapest">Cheapest first</option>
+          <option value="expensive">দাম বেশি আগে</option>
+          <option value="name">নাম (A–Z)</option>
+          <option value="shops" selected>বেশি দোকানে আছে</option>
+        </select>
+      </div>
+    </div>
+    <div id="list" class="grid"></div>
+    <p id="list-empty" class="empty" hidden>কিছু পাওয়া যায়নি। অন্য নামে খুঁজুন — যেমন “graphics card”, “processor”, “memory”।</p>
+    <button id="load-more" class="btn ghost wide" hidden>আরো দেখুন</button>
+
+    <h2 class="section-title">Budget Ready Builds <span class="hint">আনুমানিক · cheapest compatible set</span></h2>
+    <div id="ready-builds" class="grid"></div>
+
+    <h2 class="section-title">Shop add করুন <span class="hint">আপনার পছন্দের দোকান নেই?</span></h2>
+    <div class="card pad request-card">
+      <p class="muted" style="margin-top:0">যেকোনো দোকান add করার request পাঠান — যাচাই করে আমরা দাম compare-এ যোগ করব। Component খুঁজে না পেলে বা ভুল দাম দেখলেও জানাতে পারবেন।</p>
+      <form id="request-form" novalidate>
+        <label class="field"><span>কী জানাতে চান?</span>
+          <select id="req-type">
+            <option value="shop">নতুন দোকান add করুন</option>
+            <option value="component">Component খুঁজে পাচ্ছি না</option>
+            <option value="price_correction">ভুল দাম ঠিক করুন</option>
+          </select></label>
+        <label class="field" data-req-shop><span>দোকানের নাম *</span>
+          <input id="req-shop" type="text" maxlength="80" placeholder="যেমন: Vibe Gaming" autocomplete="off"></label>
+        <label class="field" data-req-shop><span>Website / Facebook page link *</span>
+          <input id="req-website" type="url" maxlength="200" placeholder="যেমন: vibegaming.com.bd" autocomplete="off" inputmode="url"></label>
+        <label class="field" data-req-comp hidden><span>Component-এর নাম *</span>
+          <input id="req-component" type="text" maxlength="160" placeholder="যেমন: Ryzen 5 5600" autocomplete="off"></label>
+        <label class="field"><span>নোট (optional)</span>
+          <textarea id="req-note" maxlength="500" rows="2" placeholder="আর কিছু জানাতে চাইলে লিখুন"></textarea></label>
+        <label class="field"><span>যোগাযোগ (optional — email / phone)</span>
+          <input id="req-contact" type="text" maxlength="80" placeholder="Add হলে জানাতে পারব" autocomplete="off"></label>
+        <input id="req-honeypot" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <button type="submit" class="btn black wide" id="req-submit">Request পাঠান</button>
+        <p id="req-msg" class="counts" aria-live="polite"></p>
+      </form>
+    </div>
+    <p class="fineprint">দাম প্রতিটি দোকানের website থেকে সংগ্রহ করা, কেনার আগে দোকানের page-এ যাচাই করুন। Bundle price ও out-of-stock কখনো “cheapest” হিসেবে দেখানো হয় না।</p>
+  </section>
+
+  <!-- BUILD -->
+  <section id="view-build" class="view" hidden>
+    <h2 class="page-title">Your Build <span class="hint">নিজের PC বানান</span></h2>
+    <div id="build-slots"></div>
+    <div id="build-compat"></div>
+    <div id="build-totals"></div>
+    <div class="row gap">
+      <button id="share-build" class="btn black">Share link copy করুন</button>
+      <button id="copy-summary" class="btn ghost">Summary copy</button>
+      <button id="clear-build" class="btn ghost danger">Clear</button>
+    </div>
+    <p id="share-msg" class="counts" aria-live="polite"></p>
+  </section>
+
+  <!-- PRICE UPDATES -->
+  <section id="view-updates" class="view" hidden>
+    <h2 class="page-title">Price Updates <span class="hint">আজকের দাম পরিবর্তন</span></h2>
+    <p id="updates-summary" class="counts" aria-live="polite"></p>
+    <label class="searchbox">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <input id="updates-search" type="search" placeholder="Component / দোকান খুঁজুন..." autocomplete="off"
+             aria-label="Search price updates">
+    </label>
+    <nav id="updates-filters" class="chips" aria-label="Price update filters">
+      <button class="chip active" data-ufilter="all">সব</button>
+      <button class="chip" data-ufilter="down">▼ দাম কমেছে</button>
+      <button class="chip" data-ufilter="up">▲ দাম বেড়েছে</button>
+      <button class="chip" data-ufilter="stock">Stock পরিবর্তন</button>
+    </nav>
+    <div id="updates-list"></div>
+    <p class="fineprint">শুধু যেসব component-এর দাম বা stock বদলেছে সেগুলোই এখানে আসে, প্রতিদিনের update থেকে automatically। কেনার আগে দোকানের page-এ দাম যাচাই করুন।</p>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="view-compare" class="view" hidden>
+    <h2 class="page-title">Compare <span class="hint">দোকানভেদে দাম</span></h2>
+    <label class="searchbox">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <input id="compare-search" type="search" placeholder="কোন component compare করবেন?" autocomplete="off">
+    </label>
+    <div id="compare-results" class="grid"></div>
+  </section>
+
+  <!-- PROFILE -->
+  <section id="view-profile" class="view" hidden>
+    <h2 class="page-title">Profile</h2>
+    <div class="card pad">
+      <p><strong>PC Builder</strong> — বাংলাদেশের ১৪টি PC shop-এর দাম এক জায়গায়।</p>
+      <p><a class="zcbrand" href="https://zeroconflict.tech" target="_blank" rel="noopener"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect width="28" height="28" rx="7" fill="#111"/><path d="M8.5 8.5h11l-11 11h11" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A Zero Conflict product</span></a></p>
+      <p><a href="https://zerostudio.tech" target="_blank" rel="noopener">Explore our more products</a></p>
+      <p id="profile-stats" class="muted"></p>
+      <p id="profile-shops" class="muted"></p>
+      <p><button class="btn ghost" data-goto="home" id="profile-add-shop">+ Shop add করার request পাঠান</button></p>
+      <p class="muted">আপনার build এই device-এই save থাকে (localStorage), কোনো account লাগে না। Share link দিয়ে build অন্যকে পাঠাতে পারবেন।</p>
+      <p class="muted">ভুল দাম দেখলে দোকানের page-এর দামটাই final — কেনার আগে যাচাই করুন।</p>
+    </div>
+  </section>
+
+  <!-- DETAIL -->
+  <section id="view-detail" class="view" hidden>
+    <button id="detail-back" class="btn ghost">← ফিরে যান</button>
+    <div id="detail-body"></div>
+  </section>
+</main>
+
+<footer class="zcfoot"><a class="zcbrand" href="https://zeroconflict.tech" target="_blank" rel="noopener"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect width="28" height="28" rx="7" fill="#111"/><path d="M8.5 8.5h11l-11 11h11" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A Zero Conflict product</span></a><div class="zcother"><span>Our other products</span><nav aria-label="Our other products"><a href="https://busbondhu.zerostudio.tech" target="_blank" rel="noopener">BusBondhu</a><a href="https://techunlock.tech" target="_blank" rel="noopener">TechUnlock</a><a href="https://bazardam.zerostudio.tech" target="_blank" rel="noopener">BazarDam</a><a href="https://researchdesk.zerostudio.tech" target="_blank" rel="noopener">ResearchDesk</a><a href="https://zerostudio.tech" target="_blank" rel="noopener">Explore our more products</a></nav></div></footer>
+
+<!-- PICKER -->
+<div id="picker" class="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="picker-title">
+  <div class="sheet-card">
+    <div class="row between">
+      <h3 id="picker-title">Component বেছে নিন</h3>
+      <button id="picker-close" class="btn ghost small" aria-label="Close">✕</button>
+    </div>
+    <label class="searchbox">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <input id="picker-search" type="search" placeholder="Search..." autocomplete="off">
+    </label>
+    <div id="picker-list"></div>
+    <button id="picker-more" class="btn ghost wide" hidden>আরো দেখুন</button>
+  </div>
+</div>
+
+<nav class="bottomnav" aria-label="Main">
+  <button data-view="home" class="active"><span class="dot"></span>Home</button>
+  <button data-view="build"><span class="dot"></span>Build</button>
+  <button data-view="compare"><span class="dot"></span>Compare</button>
+  <button data-view="updates"><span class="dot"></span>Updates</button>
+  <button data-view="profile"><span class="dot"></span>Profile</button>
+</nav>
+
+<script src="js/config.js"></script>
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -6,18 +6,19 @@
 <title>PC Builder — বাংলাদেশে PC Parts-এর দাম Compare করুন | pcbuilder.zerostudio.tech</title>
 <meta name="description" content="PC Builder: Star Tech, Ryans, Techland সহ ১৪টি দোকানের CPU, GPU, RAM, SSD-র দাম এক জায়গায় compare করুন, compatibility check সহ নিজের PC build বানান।">
 <link rel="canonical" href="https://pcbuilder.zerostudio.tech/">
-<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#28784e">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PC Builder">
 <meta property="og:title" content="PC Builder — PC Components Price Index, Bangladesh">
 <meta property="og:description" content="১৪টি দোকানের দাম compare করুন, cheapest mix-এ PC build বানান। Compatibility check সহ।">
 <meta property="og:url" content="https://pcbuilder.zerostudio.tech/">
-<meta property="og:image" content="https://pcbuilder.zerostudio.tech/assets/og.png">
+<meta property="og:image" content="https://pcbuilder.zerostudio.tech/assets/icon.svg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon.svg">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/intelligence.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"PC Builder",
  "url":"https://pcbuilder.zerostudio.tech/",
@@ -36,7 +37,7 @@
       <p class="tagline">PC COMPONENTS · PRICE INDEX</p>
     </div>
   </div>
-  <span class="live-dot" title="দাম নিয়মিত update হয়" aria-hidden="true"></span>
+  <div class="header-actions"><button type="button" id="theme-toggle" class="header-btn" aria-label="Switch color theme">◐</button><button type="button" class="header-btn" data-goto="profile" aria-label="Saved and settings">♡</button></div>
 </header>
 
 <main id="app">
@@ -47,11 +48,15 @@
       <input id="search" type="search" placeholder="Search CPU, GPU, RAM..." autocomplete="off"
              aria-label="Search components — processor, graphics card, memory লিখলেও চলবে">
     </label>
-    <nav id="chips" class="chips" aria-label="Categories"></nav>
+    <section id="market-overview" class="market-overview" aria-label="Market overview" aria-live="polite"><div class="market-title"><div><div class="eyebrow">BANGLADESH PC MARKET</div><h2>Today’s market</h2><p class="muted">Loading latest price index...</p></div></div><div class="market-stats skeleton-block"></div></section>
+<div id="market-deal"></div>
+<div class="explore-heading"><div><div class="eyebrow">COMPONENT CATALOG</div><h2>Explore parts</h2></div><button class="btn ghost" id="filter-open">Filters</button></div>
+<nav id="chips" class="chips" aria-label="Categories"></nav>
     <p id="counts" class="counts" aria-live="polite"></p>
 
     <div id="featured"></div>
     <div id="build-summary"></div>
+<div id="sticky-build" class="sticky-build" hidden></div>
 
     <div class="list-head">
       <h2 id="list-title">সব Components</h2>
@@ -70,7 +75,7 @@
     <button id="load-more" class="btn ghost wide" hidden>আরো দেখুন</button>
 
     <h2 class="section-title">Budget Ready Builds <span class="hint">আনুমানিক · cheapest compatible set</span></h2>
-    <div id="ready-builds" class="grid"></div>
+    <div class="card pad build-controls"><label class="field"><span>Build purpose</span><select id="ready-purpose"><option value="gaming">Gaming</option><option value="editing">Editing</option><option value="coding">Programming</option><option value="office">Office</option></select></label><div><label class="field"><span>Custom budget (BDT)</span><input type="number" id="ready-budget" min="20000" max="500000" step="1000" value="60000"></label><button class="btn black" id="ready-generate">Find estimated build</button></div></div><div id="custom-build-result" class="grid"></div><div id="ready-builds" class="grid"></div>
 
     <h2 class="section-title">Shop add করুন <span class="hint">আপনার পছন্দের দোকান নেই?</span></h2>
     <div class="card pad request-card">
@@ -103,6 +108,7 @@
   <!-- BUILD -->
   <section id="view-build" class="view" hidden>
     <h2 class="page-title">Your Build <span class="hint">নিজের PC বানান</span></h2>
+<div class="card pad build-controls"><div><h3>Build budget</h3><label class="field"><span>Budget (BDT)</span><input id="build-budget" type="number" min="1000" max="2000000" step="1000" placeholder="60000"></label><div id="budget-status" aria-live="polite"></div></div><div><h3>Save your setup</h3><label class="field"><span>Build name</span><input id="build-name" maxlength="80" placeholder="My Gaming PC"></label><button id="save-build" class="btn black">Save build</button><button id="print-build" class="btn ghost">Print / PDF</button></div></div>
     <div id="build-slots"></div>
     <div id="build-compat"></div>
     <div id="build-totals"></div>
@@ -140,12 +146,13 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
       <input id="compare-search" type="search" placeholder="কোন component compare করবেন?" autocomplete="off">
     </label>
-    <div id="compare-results" class="grid"></div>
+    <div id="spec-compare" class="card pad"></div><div id="compare-results" class="grid"></div>
   </section>
 
   <!-- PROFILE -->
   <section id="view-profile" class="view" hidden>
-    <h2 class="page-title">Profile</h2>
+    <h2 class="page-title">Saved &amp; Profile</h2>
+<div id="saved-area"></div>
     <div class="card pad">
       <p><strong>PC Builder</strong> — বাংলাদেশের ১৪টি PC shop-এর দাম এক জায়গায়।</p>
       <p><a class="zcbrand" href="https://zeroconflict.tech" target="_blank" rel="noopener"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect width="28" height="28" rx="7" fill="#111"/><path d="M8.5 8.5h11l-11 11h11" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A Zero Conflict product</span></a></p>
@@ -167,6 +174,7 @@
 
 <footer class="zcfoot"><a class="zcbrand" href="https://zeroconflict.tech" target="_blank" rel="noopener"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect width="28" height="28" rx="7" fill="#111"/><path d="M8.5 8.5h11l-11 11h11" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A Zero Conflict product</span></a><div class="zcother"><span>Our other products</span><nav aria-label="Our other products"><a href="https://busbondhu.zerostudio.tech" target="_blank" rel="noopener">BusBondhu</a><a href="https://techunlock.tech" target="_blank" rel="noopener">TechUnlock</a><a href="https://bazardam.zerostudio.tech" target="_blank" rel="noopener">BazarDam</a><a href="https://researchdesk.zerostudio.tech" target="_blank" rel="noopener">ResearchDesk</a><a href="https://zerostudio.tech" target="_blank" rel="noopener">Explore our more products</a></nav></div></footer>
 
+<details class="zcfoot" id="image-attributions"><summary>Product photo credits and licenses</summary><div id="photo-credits"></div><p class="fineprint">Where an exact-model approved photo is missing, a category illustration is shown.</p></details>
 <!-- PICKER -->
 <div id="picker" class="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="picker-title">
   <div class="sheet-card">
@@ -183,16 +191,17 @@
   </div>
 </div>
 
-<nav class="bottomnav" aria-label="Main">
-  <button data-view="home" class="active"><span class="dot"></span>Home</button>
-  <button data-view="build"><span class="dot"></span>Build</button>
-  <button data-view="compare"><span class="dot"></span>Compare</button>
-  <button data-view="updates"><span class="dot"></span>Updates</button>
-  <button data-view="profile"><span class="dot"></span>Profile</button>
+<div id="filter-sheet" class="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="filter-title"><div class="sheet-card"><div class="row between"><h3 id="filter-title">Filter components</h3><button id="filter-close" class="btn ghost small" aria-label="Close">×</button></div><label class="field"><span>Brand</span><select id="brand-filter"><option value="">All brands</option></select></label><label class="field"><span>Minimum price (BDT)</span><input id="min-price" type="number" min="0" placeholder="0"></label><label class="field"><span>Maximum price (BDT)</span><input id="max-price" type="number" min="0" placeholder="Any"></label><p id="filter-error" role="alert" class="counts"></p><div class="row gap"><button id="filter-apply" class="btn black">Apply filters</button><button id="filter-reset" class="btn ghost">Reset</button></div></div></div><nav class="bottomnav" aria-label="Main">
+  <button data-view="home" class="active"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H4z"/><path d="M10 20v-6h4v6"/></svg>Home</button>
+  <button data-view="build"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="9" r="3"/><path d="M8 16h8"/></svg>Build</button>
+  <button data-view="compare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h17l-4-4M20 17H3l4 4"/></svg>Compare</button>
+  <button data-view="updates"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19h18M5 15l5-5 4 3 6-8M17 5h3v3"/></svg>Updates</button>
+  <button data-view="profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 4.8 13a4.5 4.5 0 0 1 7.2-5.3 4.5 4.5 0 0 1 7.2 5.3z"/></svg>Saved</button>
 </nav>
 
 <script src="js/config.js"></script>
 <script src="js/core.js"></script>
+<script src="js/intelligence.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

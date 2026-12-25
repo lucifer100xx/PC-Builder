@@ -127,3 +127,27 @@ git push -u origin main
   read; admin views in Supabase Table Editor, see tools/requests.sql).
   Client spam guards: validation, honeypot, max 3 requests/device/day.
 - localStorage persistence, PWA offline basics, SEO meta/OG/JSON-LD
+
+## V2 — Price Intelligence (review branch)
+
+The cream + forest-green redesign keeps the original static Vercel architecture, request intake, 14-shop price data, PWA, existing saved builds and share URL format. No production deployment has been run by this change.
+
+### New functionality
+- Market overview based on the latest real snapshot, featured verified recent price drop (or a plainly labelled featured part), seller comparisons, date/source/stock freshness warnings.
+- Responsive cards, mobile filter bottom sheet (brand, min/max), compact navigation, sticky selected-build total, smooth reduced-motion-aware transitions and persistent light/dark theme.
+- Per-seller 7/30/90-day actual price observations and lowest recorded eligible observation, not fabricated continuous or all-time prices. Old diff feed did not track bundle flags; historical context is explicitly qualified.
+- Device-local favorite parts and target price watch (checks on page load; no background push). Compare up to four component specs, preserving missing specification values. No unsupported benchmark scores.
+- Named local builds, duplicate/load/delete, manual budget tracking, purpose-based estimated ready builds, print-to-PDF. Existing pure compatibility logic preserved; now checks GPU/case and cooler/case fit if dimensions exist. The catalog currently lacks many power/clearance fields; no guarantee of full compatibility.
+- Exact-model approved product thumbnails on list/detail/build/compare, lazy loading, fallback, source and license attribution. The current repository did not contain product photo fields. Four exact-model licensed Wikimedia photographs are seeded as optimized local WebP thumbnails with original licenses and credits. Other components intentionally show labelled category placeholders until approved imagery is supplied. Do not confuse a category illustration with a product photo.
+- Catalog normalization separates 26 existing duplicate ID groups at runtime. Old shared links resolve by unique seller when possible; ambiguous variants are not guessed. This avoids silently substituting a different model. Original raw catalog and price history remain untouched.
+- PWA shell updated for new JS/CSS, missing raster icon references removed, data cache updated.
+
+### Owner workflow
+- `python tools/audit_catalog.py` generates a read-only coverage/staleness/duplicate QA report.
+- Manage requests through the original Supabase table editor with existing RLS. No public admin interface, credentials or data access were added.
+- To import images in bulk, obtain exact-model URLs and permission/license from approved sources. See `tools/import_product_images.py --help`; dry-run before `--write`. Independent `data/product-images.json` survives price refreshes; source/credit/license required for each entry.
+- Price-history pipeline adds bundle flags on new observations and preserves new optional spec fields when scraper data provides them. Full daily history before the first recorded observation is not available.
+- Run `node tests/test_core.js`, `node tests/test_intelligence.js`, and optional `node tests/test_dom.js` with jsdom 26. See V2_STATUS.md for test scope and release limitations.
+
+### Before public launch
+Expand exact-model approved photo coverage; collect reliable spec/benchmark and historical snapshots, complete true background price-alert delivery if desired, and configure owner-only admin/backend rather than exposing credentials. Verify the existing daily production scrape/deploy job uses this branch's source after review and test the hosted preview before merging main.

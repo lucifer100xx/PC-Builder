@@ -51,7 +51,7 @@ CATEGORY_ALIASES = {"processor": "cpu", "graphics-card": "gpu", "graphics": "gpu
                     "mainboard": "motherboard", "memory": "ram", "storage": "ssd",
                     "power-supply": "psu", "casing": "case", "display": "monitor",
                     "hard-disk": "hdd", "hard-drive": "hdd"}
-SPEC_KEYS = ["socket", "ddr", "form_factor", "wattage", "capacity", "chipset", "tdp"]
+SPEC_KEYS = ["socket", "ddr", "form_factor", "wattage", "capacity", "chipset", "tdp", "length_mm", "gpu_clearance_mm", "cooler_height_mm", "max_cooler_height_mm", "cores", "threads", "vram", "interface"]
 
 
 def first(d, *keys):
@@ -259,6 +259,7 @@ def diff_components(prev_components, new_components, date_str):
             "change": change,
             "pct": round(change * 100.0 / old["price"], 1) if old.get("price") else None,
             "old_stock": old.get("stock_label"),
+            "old_bundle": bool(old.get("bundle")), "new_bundle": bool(cur.get("bundle")),
             "new_stock": cur.get("stock_label"),
             "url": cur.get("url"),
         })

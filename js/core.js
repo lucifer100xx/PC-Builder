@@ -148,6 +148,10 @@
         issues.push({ level: 'warn', msg: `Cooler-এর socket list-এ ${s('cpu').socket} নেই — কেনার আগে যাচাই করুন` });
       }
     }
+    if (build.gpu && build.case && Number(s('gpu').length_mm)>0 && Number(s('case').gpu_clearance_mm)>0 &&
+      Number(s('gpu').length_mm)>Number(s('case').gpu_clearance_mm)) issues.push({level:'error',msg:'GPU length exceeds case clearance'});
+    if (build.cooler && build.case && Number(s('cooler').cooler_height_mm)>0 && Number(s('case').max_cooler_height_mm)>0 &&
+      Number(s('cooler').cooler_height_mm)>Number(s('case').max_cooler_height_mm)) issues.push({level:'error',msg:'CPU cooler exceeds case clearance'});
     const wattage = estimateWattage(build);
     if (build.psu && s('psu').wattage) {
       if (s('psu').wattage < wattage.load) {
@@ -168,7 +172,7 @@
     let chosenTotal = 0, cheapestMixTotal = 0;
     const perShop = {}; // shop -> {total, count}
     for (const [, { component, offer }] of entries) {
-      const chosen = offer && inStock(offer) ? offer : cheapestOffer(component);
+      const chosen = offer && isEligible(offer) ? offer : cheapestOffer(component);
       if (chosen) chosenTotal += chosen.price;
       const cheap = cheapestOffer(component);
       if (cheap) cheapestMixTotal += cheap.price;
@@ -205,12 +209,12 @@
   }
 
   // Cheapest compatible set close to (but not over) each budget tier. Estimate only.
-  function readyBuilds(components, tiers) {
+  function readyBuilds(components, tiers, options) {
     tiers = tiers || [40000, 60000, 80000, 120000];
     const byCat = {};
     for (const c of components) (byCat[c.category] = byCat[c.category] || []).push(c);
     return tiers.map(budget => {
-      const needGpu = budget >= 60000;
+      const needGpu = options?.purpose ? ['gaming','editing'].includes(options.purpose) : budget >= 60000;
       const pools = {
         cpu: sampleAcrossPrice(byCat.cpu || [], 10),
         motherboard: sampleAcrossPrice(byCat.motherboard || [], 10),
@@ -258,15 +262,16 @@
       .map(([slot, v]) => `${slot}:${v.component.id}@${encodeURIComponent(v.offer ? v.offer.shop : '')}`)
       .join(',');
   }
-  function decodeBuild(str, byId) {
+  function decodeBuild(str, byId, aliases) {
     const selection = {};
     for (const part of String(str || '').split(',').filter(Boolean)) {
       const m = part.match(/^(\w+):([^@]+)@?(.*)$/);
       if (!m || !SLOTS.includes(m[1])) continue;
-      const component = byId[m[2]];
-      if (!component) continue;
-      const shop = decodeURIComponent(m[3] || '');
-      const offer = (component.offers || []).find(o => o.shop === shop) || cheapestOffer(component);
+      let shop='';try{shop=decodeURIComponent(m[3] || '')}catch{continue}
+      let component = byId[m[2]];
+      if (!component && aliases?.[m[2]]){const matches=aliases[m[2]].filter(c=>c.offers.some(o=>o.shop===shop));if(matches.length===1)component=matches[0];}
+      if (!component || component.category !== m[1]) continue;
+      const offer = (component.offers || []).find(o => o.shop === shop && isEligible(o)) || cheapestOffer(component);
       selection[m[1]] = { component, offer };
     }
     return selection;

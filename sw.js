@@ -1,7 +1,7 @@
 /* PC Builder service worker — offline basics.
    App shell: cache-first. data/*.json: network-first (fresh prices),
    falling back to the last cached copy offline. Bump VERSION on shell changes. */
-const VERSION = 'pcbuilder-intelligence-v2';
+const VERSION = 'pcbuilder-intelligence-v2.1';
 const SHELL = ['./', 'index.html', 'css/style.css', 'css/intelligence.css', 'js/core.js', 'js/intelligence.js', 'js/app.js',
   'js/config.js', 'manifest.webmanifest', 'assets/icon.svg'];
 

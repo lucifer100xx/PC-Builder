@@ -151,3 +151,6 @@ The cream + forest-green redesign keeps the original static Vercel architecture,
 
 ### Before public launch
 Expand exact-model approved photo coverage; collect reliable spec/benchmark and historical snapshots, complete true background price-alert delivery if desired, and configure owner-only admin/backend rather than exposing credentials. Verify the existing daily production scrape/deploy job uses this branch's source after review and test the hosted preview before merging main.
+
+### V2.1 search & PC bundle offers
+Search results can be added directly (with the specific eligible seller) without leaving search. The PC bundle discovery section, filter, and seller links distinguish conditional component prices from standalone prices; the former never enter estimated build totals. Check the seller for full PC purchase requirements and availability.

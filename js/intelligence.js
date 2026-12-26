@@ -60,5 +60,10 @@ function watchMatches(saved,components,cheapest,now){
  const by=new Map(components.map(x=>[x.id,x]));
  return saved.filter(w=>validPrice(w.target)).map(w=>{const c=by.get(w.id),offer=c&&cheapest(c);return c&&offer&&offer.stock_label==='in'&&!offer.bundle&&ageDays(offer.checked_at,now)!==null&&ageDays(offer.checked_at,now)<=3&&offer.price<=w.target?{id:w.id,component:c,offer,target:w.target}:null}).filter(Boolean)
 }
-return{dateKey,ageDays,safeHttps,allowedImage,historyPoints,trackedLow,marketStats,bestDeal,priceFilter,compareRows,watchMatches,normalizeCatalog,remapHistory}
+// Only seller-level bundle flags are evidence of a conditional offer.
+function bundleOffers(components, confirmedOnly=false){
+ return components.flatMap(c=>(c.offers||[]).filter(o=>o.bundle===true&&validPrice(o.price)&&o.stock!==false&&o.stock!=='out_of_stock'&&o.stock_label!=='out'&&(!confirmedOnly||o.stock_label==='in')).map(o=>({c,o})))
+ .sort((a,b)=>Number(b.o.stock_label==='in')-Number(a.o.stock_label==='in')||a.o.price-b.o.price||a.c.name.localeCompare(b.c.name));
+}
+return{bundleOffers,dateKey,ageDays,safeHttps,allowedImage,historyPoints,trackedLow,marketStats,bestDeal,priceFilter,compareRows,watchMatches,normalizeCatalog,remapHistory}
 });

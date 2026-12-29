@@ -9,7 +9,7 @@ assert.equal(I.safeHttps('javascript:alert(1)'),null);
 assert.equal(I.allowedImage({component_id:'other',approved:true,url:'https://example.com/a.jpg',source:'https://example.com',credit:'X',license:'https://example.com/license'},'test'),null);
 assert.equal(I.allowedImage({component_id:'test',approved:false,url:'https://example.com/a.jpg',source:'https://example.com',credit:'X',license:'https://example.com/license'},'test'),null);
 const images=require('../data/product-images.json').images;
-assert.equal(Object.keys(images).filter(id=>catalog.components.find(c=>c.id===id)&&I.allowedImage(images[id],id)).length,4);
+assert.ok(Object.keys(images).filter(id=>catalog.components.find(c=>c.id===id)&&I.allowedImage(images[id],id)).length>=78);
 assert.deepEqual(I.historyPoints(a,[e,{...e,shop:'B',new_price:1},{...e,date:'2026-12-24',new_stock:'out',new_price:2}], 'A',7,'2026-12-26').map(x=>x.price),[120,110]);
 assert.equal(I.trackedLow(a,[e],'A','2026-12-26'),110);
 assert.equal(I.bestDeal([a],[{...e,date:'2026-12-25',new_price:110}],'2026-12-26').c.id,'test');
@@ -38,3 +38,23 @@ const bundleResults=require('../js/intelligence.js').bundleOffers(bundleFixture)
 require('node:assert/strict').deepEqual(bundleResults.map(x=>x.o.price),[80,70]);
 require('node:assert/strict').deepEqual(require('../js/intelligence.js').bundleOffers(bundleFixture,true).map(x=>x.o.price),[80]);
 console.log('Verified conditional bundle ranking and stock filtering.');
+
+// Bundle merge: standalone combo listings join catalog bundle offers,
+// dedupe by shop+URL+price, out-of-stock dropped, bundle query matching.
+const intel=require('../js/intelligence.js');
+const merged=intel.mergeBundleOffers(bundleFixture,[
+ {title:'Ryzen 5 5600G + B450M Combo',shop:'Onix',price:29600,stock_label:'in',url:'https://www.onixbd.com/x',checked_at:'2026-12-29',type:'combo',includes:['Ryzen 5 5600G','B450M'],component_id:'x'},
+ {title:'dup',shop:'Onix',price:29600,stock_label:'in',url:'https://www.onixbd.com/x',type:'combo'},
+ {title:'oos combo',shop:'Onix',price:100,stock_label:'out',url:'https://www.onixbd.com/y',type:'combo'},
+ {title:'bad price',shop:'Onix',price:0,stock_label:'in',url:'https://www.onixbd.com/z',type:'combo'},
+]);
+assert.deepEqual(merged.map(r=>r.price),[80,29600,70]);
+assert.equal(merged[1].type,'combo');
+assert.equal(intel.isBundleQuery('bundle'),true);
+assert.equal(intel.isBundleQuery('5600g combo'),true);
+assert.equal(intel.isBundleQuery('বান্ডেল'),true);
+assert.equal(intel.isBundleQuery('ryzen 5600'),false);
+assert.equal(intel.bundleMatches(merged[1],'bundle'),true);
+assert.equal(intel.bundleMatches(merged[1],'5600g combo'),true);
+assert.equal(intel.bundleMatches(merged[1],'intel bundle'),false);
+console.log('Verified bundle merge, dedupe and bundle search matching.');

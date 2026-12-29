@@ -154,3 +154,22 @@ Expand exact-model approved photo coverage; collect reliable spec/benchmark and 
 
 ### V2.1 search & PC bundle offers
 Search results can be added directly (with the specific eligible seller) without leaving search. The PC bundle discovery section, filter, and seller links distinguish conditional component prices from standalone prices; the former never enter estimated build totals. Check the seller for full PC purchase requirements and availability.
+
+### V2.2 bundle offers + pictures (2026-12-29)
+- `data/bundle-offers.json`: verified standalone bundle/combo listings
+  (Techland "price valid only with PC bundle" CPUs, Onix component combos and
+  combo PCs) merged with catalog bundle-flagged offers in the PC Bundle
+  Offers section. Search `bundle` / `combo` / `বান্ডেল` surfaces them all;
+  category filters no longer hide them. Bundle prices are never BEST/
+  cheapest and never enter custom-build totals.
+- `tools/build_data.py`: per shop, best standalone AND best bundle offer both
+  survive dedupe; bundle evidence also detected from seller wording
+  ("bundle with PC", "combo", ...) in name/URL/note; bundle offers are exempt
+  from the standalone median-outlier filter. Daily cron must keep these rules
+  or bundle offers disappear again.
+- Pictures: exact-model only via `data/product-images.json` +
+  `tools/import_product_images.py` (approved records, credit/source/license,
+  lazy-load, category-icon fallback). Remote shop/manufacturer URLs are used
+  so GitHub + live + cron stay consistent; local WebP copies remain for the
+  original 14. Daily runs should add newly verified exact-model photos for
+  popular components and never use a wrong-model/generic photo.

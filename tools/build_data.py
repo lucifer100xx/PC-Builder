@@ -19,11 +19,15 @@ same product into duplicate cards). Variant tokens (capacity, wattage,
 chipset/socket implied by model, DDR, Wi-Fi, RGB, OC, colour, CL, V1/V2)
 are kept, so genuinely different variants never merge; tray/box offers of
 the same model merge and stay labelled per offer.
-Per shop per component only ONE offer survives: cheapest in-stock non-bundle
-first, else cheapest in-stock, else cheapest overall.
-Sanity filters: price must be 100..2,000,000 BDT; offers whose price is
-<0.35x or >3x the component median (when >=4 offers) are dropped as
-likely scrape errors (wrong product / bundle / duplicate listing).
+Per shop per component the best STANDALONE offer and the best BUNDLE offer
+both survive (a shop's bundle price must never be deduped away by its
+standalone listing, and vice versa). Bundle evidence: raw bundle/is_bundle
+flag, or clear seller wording in name/URL/note ("bundle with pc", "combo",
+"price valid only with pc bundle", ...).
+Sanity filters: price must be 100..2,000,000 BDT; standalone offers whose
+price is <0.35x or >3x the standalone median (when >=4 standalone offers)
+are dropped as likely scrape errors. Bundle/combo offers are exempt: their
+price legitimately covers more (or less) than the single component.
 Usage: python3 tools/build_data.py [--input-dir DIR] [--output FILE]
 
 Price history: every run diffs the new components against the previous
@@ -294,6 +298,18 @@ def update_price_history(prev_components, new_components, history_path, date_str
     return len(fresh)
 
 
+BUNDLE_RE = re.compile(
+    r"bundle\s*with\s*(a\s*)?pc|pc\s*bundle|with\s*pc\s*bundle|"
+    r"only\s*with\s*(a\s*)?(full\s*)?pc|combo\s*(pc|offer|deal|pack)?\b|"
+    r"component[- ]combo|bundle\s*offer", re.I)
+
+def detect_bundle(raw, name):
+    if first(raw, "bundle", "is_bundle"):
+        return True
+    hay = " ".join(str(first(raw, k) or "") for k in
+                   ("url", "link", "product_url", "note", "notes", "terms"))
+    return bool(BUNDLE_RE.search(str(name) + " " + hay))
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--input-dir", default=str(pathlib.Path.home() / "workspace/pcbandhu-data"))
@@ -364,26 +380,29 @@ def main():
                 "warranty": first(raw, "warranty"),
                 "url": first(raw, "url", "link", "product_url"),
                 "tray_box": norm_tray(first(raw, "tray_box", "tray")),
-                "bundle": bool(first(raw, "bundle", "is_bundle")),
+                "bundle": detect_bundle(raw, name),
                 "checked_at": first(raw, "checked_at", "scraped_at", "updated_at"),
             }
             rank = (0 if offer["stock_label"] == "in" and not offer["bundle"]
                     else 1 if offer["stock"] and not offer["bundle"]
                     else 2 if offer["stock"] else 3, price)
-            existing = comp["_offers"].get(shop)
+            slot = (shop, offer["bundle"])  # keep standalone AND bundle per shop
+            existing = comp["_offers"].get(slot)
             if existing is None:
-                comp["_offers"][shop] = (rank, offer)
+                comp["_offers"][slot] = (rank, offer)
             else:
                 stats["deduped"] += 1
                 if rank < existing[0]:
-                    comp["_offers"][shop] = (rank, offer)
+                    comp["_offers"][slot] = (rank, offer)
 
     components = []
     for comp in groups.values():
         offers = [o for _, o in comp["_offers"].values()]
-        if len(offers) >= 4:  # outlier sanity vs median
-            median = statistics.median(o["price"] for o in offers)
-            sane = [o for o in offers if 0.35 * median <= o["price"] <= 3 * median]
+        standalone = [o for o in offers if not o["bundle"]]
+        if len(standalone) >= 4:  # outlier sanity vs standalone median only
+            median = statistics.median(o["price"] for o in standalone)
+            sane = [o for o in offers
+                    if o["bundle"] or 0.35 * median <= o["price"] <= 3 * median]
             stats["dropped_outlier"] += len(offers) - len(sane)
             offers = sane or offers
         # Confirmed in-stock first, then stock-unknown, bundle, out-of-stock.

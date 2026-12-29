@@ -40,6 +40,682 @@
       "license": "https://creativecommons.org/licenses/by-sa/4.0/",
       "changes": "Wikimedia thumbnail converted to WebP; original license preserved",
       "local_url": "assets/products/cpu-amd-ryzen-5-3400g.webp"
+    },
+    "ssd-team-mp33-256gb-gen3": {
+      "component_id": "ssd-team-mp33-256gb-gen3",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FRAM%2FLexar%2Fteam-mp33-256gb-m2-2280-nvme-pcie-ssd-11723198806_q8BY1WI1e.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/p/team-mp33-256gb-m2-pcie-ssd",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/p/team-mp33-256gb-m2-pcie-ssd",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/ssd-team-mp33-256gb-gen3.webp"
+    },
+    "ssd-team-mp33-pro-512gb-gen3": {
+      "component_id": "ssd-team-mp33-pro-512gb-gen3",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FRAM%2FLexar%2Fteam-mp33-pro-512gb-m2-2280-nvme-pcie-gen-30-x4-11720695088_Ujas2JOkK.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/p/team-mp33-pro-512gb-m2-pcie-gen3-nvme-ssd",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/p/team-mp33-pro-512gb-m2-pcie-gen3-nvme-ssd",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/ssd-team-mp33-pro-512gb-gen3.webp"
+    },
+    "ssd-team-mp44l-500gb-gen4": {
+      "component_id": "ssd-team-mp44l-500gb-gen4",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FRAM%2FLexar%2Fteam-mp44l-500gb-m2-2280-nvme-pcie-gen-4-x4-ssd-11677058157_MKQgS2Rsx.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/p/team-mp44l-500gb-m2-pcie-gen4-nvme-ssd",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/p/team-mp44l-500gb-m2-pcie-gen4-nvme-ssd",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/ssd-team-mp44l-500gb-gen4.webp"
+    },
+    "ssd-team-mp44l-1tb-gen4": {
+      "component_id": "ssd-team-mp44l-1tb-gen4",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FRAM%2FLexar%2Fteam-mp44l-1tb-m2-2280-nvme-pcie-gen-40-x4-ssd-31690790235_giYISdP32.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/p/team-mp44l-1tb-m2-2280-pcie-gen4x4-nvme-ssd",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/p/team-mp44l-1tb-m2-2280-pcie-gen4x4-nvme-ssd",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/ssd-team-mp44l-1tb-gen4.webp"
+    },
+    "ssd-team-t-force-g50-512gb": {
+      "component_id": "ssd-team-t-force-g50-512gb",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FRAM%2FLexar%2Fteam-t-force-g50-512gb-gaming-ssd-with-graphene-11762173639_ykNVIpoonl.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/p/team-t-force-g50-512gb-m2-pcie-gen4x4-nvme-ssd",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/p/team-t-force-g50-512gb-m2-pcie-gen4x4-nvme-ssd",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/ssd-team-t-force-g50-512gb.webp"
+    },
+    "ram-lexar-thor-16gb-3200mhz-ddr4": {
+      "component_id": "ram-lexar-thor-16gb-3200mhz-ddr4",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FRAM%2FLexar%2Flexar-thor-16gb-ddr4-3200mhz-dark-grey-desktop-11703680001_2TM11vxOt.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/p/lexar-thor-16gb-3200mhz-ddr4-desktop-ram",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/p/lexar-thor-16gb-3200mhz-ddr4-desktop-ram",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/ram-lexar-thor-16gb-3200mhz-ddr4.webp"
+    },
+    "ram-lexar-thor-rgb-16gb-ddr5-6000mhz-cl38": {
+      "component_id": "ram-lexar-thor-rgb-16gb-ddr5-6000mhz-cl38",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FRAM%2FLexar%2Flexar-thor-rgb-16gb-ddr5-6000mhz-black-heatsink-11777111490_s-i-ava8p.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/p/lexar-thor-rgb-16gb-ddr5-6000mhz-ram",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/p/lexar-thor-rgb-16gb-ddr5-6000mhz-ram",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/ram-lexar-thor-rgb-16gb-ddr5-6000mhz-cl38.webp"
+    },
+    "ssd-colorful-cn600-pro-256gb": {
+      "component_id": "ssd-colorful-cn600-pro-256gb",
+      "approved": true,
+      "url": "https://www.pqs.com.bd/image/cache/catalog/ssd/colorful/cn600-pro-256gb/cn600-pro-256gb-01-228x228.jpg",
+      "source": "https://www.pqs.com.bd/colorful",
+      "credit": "PQS — shop product photo",
+      "license": "https://www.pqs.com.bd/colorful",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/ssd-colorful-cn600-pro-256gb.webp"
+    },
+    "ram-colorful-battle-ax-8gb-ddr4-3200mhz-black": {
+      "component_id": "ram-colorful-battle-ax-8gb-ddr4-3200mhz-black",
+      "approved": true,
+      "url": "https://www.pqs.com.bd/image/cache/catalog/colorful-8gb-3200-black-228x228.webp",
+      "source": "https://www.pqs.com.bd/colorful",
+      "credit": "PQS — shop product photo",
+      "license": "https://www.pqs.com.bd/colorful",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/ram-colorful-battle-ax-8gb-ddr4-3200mhz-black.webp"
+    },
+    "gpu-manli-rtx-5060-8gb": {
+      "component_id": "gpu-manli-rtx-5060-8gb",
+      "approved": true,
+      "url": "https://pcbstore.com.bd/img/w640/q75/storage/products/manli-nebula-geforce-rtx-5060-8gb-gddr7-graphics-card-twin-cooler.webp",
+      "source": "https://pcbstore.com.bd/brand/manli",
+      "credit": "PCB Store — shop product photo",
+      "license": "https://pcbstore.com.bd/brand/manli",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/gpu-manli-rtx-5060-8gb.webp"
+    },
+    "cpu-amd-ryzen-5-5600": {
+      "component_id": "cpu-amd-ryzen-5-5600",
+      "url": "https://www.ryans.com/storage/media_gallery/AMD%20Ryzen%205%205600_1701081747.jpg",
+      "source": "https://www.ryans.com/amd-ryzen-5-5600-3.5ghz-4.4ghz-am4-socket-processor",
+      "credit": "Ryans — shop product photo",
+      "license": "https://www.ryans.com/amd-ryzen-5-5600-3.5ghz-4.4ghz-am4-socket-processor",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "cpu-amd-ryzen-7-7700": {
+      "component_id": "cpu-amd-ryzen-7-7700",
+      "url": "https://www.ryans.com/storage/media_gallery/AMD%20Ryzen%207%207700_1701000926.jpg",
+      "source": "https://www.ryans.com/amd-ryzen-7-7700-am5-socket-processor",
+      "credit": "Ryans — shop product photo",
+      "license": "https://www.ryans.com/amd-ryzen-7-7700-am5-socket-processor",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "cpu-amd-ryzen-7-5700x": {
+      "component_id": "cpu-amd-ryzen-7-5700x",
+      "url": "https://www.ryans.com/storage/media_gallery/AMD%20Ryzen%207%205700X_1701086722.jpg",
+      "source": "https://www.ryans.com/amd-ryzen-7-5700x-processor",
+      "credit": "Ryans — shop product photo",
+      "license": "https://www.ryans.com/amd-ryzen-7-5700x-processor",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "cpu-amd-ryzen-5-5600g": {
+      "component_id": "cpu-amd-ryzen-5-5600g",
+      "url": "https://www.ryans.com/storage/media_gallery/AMD%20Ryzen%205%205600G_1701082697.jpg",
+      "source": "https://www.ryans.com/amd-ryzen-5-5600g-desktop-processor",
+      "credit": "Ryans — shop product photo",
+      "license": "https://www.ryans.com/amd-ryzen-5-5600g-desktop-processor",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "gpu-msi-rtx-3060-ventus-2x-oc-12gb": {
+      "component_id": "gpu-msi-rtx-3060-ventus-2x-oc-12gb",
+      "url": "https://www.ryans.com/storage/media_gallery/MSI%20GeForce%20RTX%203060%20VENTUS%202X%2012G%20OC%201_1708763534.jpg",
+      "source": "https://www.ryans.com/msi-geforce-rtx-3060-ventus-2x-12g-oc-12gb-gddr6-graphics-card",
+      "credit": "Ryans — shop product photo",
+      "license": "https://www.ryans.com/msi-geforce-rtx-3060-ventus-2x-12g-oc-12gb-gddr6-graphics-card",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "gpu-msi-rtx-5050-8gb-shadow-2x-oc": {
+      "component_id": "gpu-msi-rtx-5050-8gb-shadow-2x-oc",
+      "url": "https://www.ryans.com/storage/media_gallery/MSI_GeForce_RTX_5050_8G_SHADOW_2X_OC_1754732953.webp",
+      "source": "https://www.ryans.com/msi-geforce-rtx-5050-8g-shadow-2x-oc-8gb-graphics-card",
+      "credit": "Ryans — shop product photo",
+      "license": "https://www.ryans.com/msi-geforce-rtx-5050-8g-shadow-2x-oc-8gb-graphics-card",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "gpu-msi-rtx-5060-8gb-ventus-2x-oc-v1": {
+      "component_id": "gpu-msi-rtx-5060-8gb-ventus-2x-oc-v1",
+      "url": "https://www.ryans.com/storage/products/main/msi-geforce-rtx-5060-8g-ventus-2x-oc-v1-8gb-gddr7-11786938763.webp",
+      "source": "https://www.ryans.com/msi-geforce-rtx-5060-8g-ventus-2x-oc-v1-graphics-card",
+      "credit": "Ryans — shop product photo",
+      "license": "https://www.ryans.com/msi-geforce-rtx-5060-8g-ventus-2x-oc-v1-graphics-card",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "motherboard-gigabyte-b650m-h-ddr5": {
+      "component_id": "motherboard-gigabyte-b650m-h-ddr5",
+      "url": "https://www.ryans.com/storage/media_gallery/Gigabyte%20B650M%20H_1732187401.webp",
+      "source": "https://www.ryans.com/gigabyte-b650m-h-ddr5-motherboard",
+      "credit": "Ryans — shop product photo",
+      "license": "https://www.ryans.com/gigabyte-b650m-h-ddr5-motherboard",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "motherboard-msi-pro-b650m-b": {
+      "component_id": "motherboard-msi-pro-b650m-b",
+      "url": "https://www.ryans.com/storage/media_gallery/MSI%20PRO%20B650M-B_1708850916.png",
+      "source": "https://www.ryans.com/msi-pro-b650m-b-ddr5-amd-motherboard",
+      "credit": "Ryans — shop product photo",
+      "license": "https://www.ryans.com/msi-pro-b650m-b-ddr5-amd-motherboard",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "motherboard-asus-b650m-ayw-wifi-ddr5": {
+      "component_id": "motherboard-asus-b650m-ayw-wifi-ddr5",
+      "url": "https://www.ryans.com/storage/media_gallery/Asus_B650M-AYW_(Wi-Fi_6)_1_1736944092.webp",
+      "source": "https://www.ryans.com/asus-b650m-ayw-wi-fi-6-ddr5-amd-motherboard",
+      "credit": "Ryans — shop product photo",
+      "license": "https://www.ryans.com/asus-b650m-ayw-wi-fi-6-ddr5-amd-motherboard",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "ssd-lexar-nm620-1tb-m-2-nvme": {
+      "component_id": "ssd-lexar-nm620-1tb-m-2-nvme",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/Lexar/LEXAR-NM620-1TB-M.2-NVME-SSD-1-600x600.webp",
+      "source": "https://www.pchouse.com.bd/lexar-nm620-1tb-m.2-nvme-ssd",
+      "credit": "PC House — shop product photo",
+      "license": "https://www.pchouse.com.bd/lexar-nm620-1tb-m.2-nvme-ssd",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "ram-kingston-fury-beast-16gb-ddr4-3200mhz": {
+      "component_id": "ram-kingston-fury-beast-16gb-ddr4-3200mhz",
+      "url": "https://antel.com.bd/public/uploads/all/Ftb1F8DKNonqkEwmwfJCdvqfJ2oRUcpznGB1LSJp.jpg",
+      "source": "https://antel.com.bd/product/kingston-fury-beast-16gb-ddr4-3200mhz-ram",
+      "credit": "Antel — shop product photo",
+      "license": "https://antel.com.bd/product/kingston-fury-beast-16gb-ddr4-3200mhz-ram",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "ram-pny-xlr8-16gb-ddr4-3200mhz": {
+      "component_id": "ram-pny-xlr8-16gb-ddr4-3200mhz",
+      "url": "https://www.clickbd.com/_next/image?url=https%3A%2F%2Fimg.clickbd.com%2F1771171493688-490.webp&w=1780&q=88",
+      "source": "https://www.clickbd.com/products/pny-xlr8-16gb-ddr4-3200mhz-desktop-gaming-ram",
+      "credit": "ClickBD — shop product photo",
+      "license": "https://www.clickbd.com/products/pny-xlr8-16gb-ddr4-3200mhz-desktop-gaming-ram",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "ram-corsair-vengeance-rgb-16gb-ddr5-6000mhz": {
+      "component_id": "ram-corsair-vengeance-rgb-16gb-ddr5-6000mhz",
+      "url": "https://bits.com.bd/img/540/catalog/items/2096/0.webp.webp",
+      "source": "https://bits.com.bd/product/corsair-vengeance-rgb-16gb-ddr5-6000mhz-cl36-desktop-ram",
+      "credit": "Brotherhood IT — shop product photo",
+      "license": "https://bits.com.bd/product/corsair-vengeance-rgb-16gb-ddr5-6000mhz-cl36-desktop-ram",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "ram-pny-xlr8-8gb-ddr4-3200mhz": {
+      "component_id": "ram-pny-xlr8-8gb-ddr4-3200mhz",
+      "url": "https://www.clickbd.com/_next/image?url=https%3A%2F%2Fimg.clickbd.com%2F1771220055926-191.webp&w=1780&q=88",
+      "source": "https://www.clickbd.com/products/pny-xlr8-8gb-ddr4-3200mhz-desktop-gaming-ram",
+      "credit": "ClickBD — shop product photo",
+      "license": "https://www.clickbd.com/products/pny-xlr8-8gb-ddr4-3200mhz-desktop-gaming-ram",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "ssd-kingston-kc3000-1tb-gen4": {
+      "component_id": "ssd-kingston-kc3000-1tb-gen4",
+      "url": "https://antel.com.bd/public/uploads/all/ERjLP6xFVEtBvaYQWmKHVJFd0264RH470P0vcICl.jpg",
+      "source": "https://antel.com.bd/product/kingston-kc3000-pcie-40-nvme-m2-1024-gb",
+      "credit": "Antel — shop product photo",
+      "license": "https://antel.com.bd/product/kingston-kc3000-pcie-40-nvme-m2-1024-gb",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "ssd-kingston-kc3000-512gb-gen4": {
+      "component_id": "ssd-kingston-kc3000-512gb-gen4",
+      "url": "https://antel.com.bd/public/uploads/all/bzXO1Xbpa106Mz9gvBjq2sV2E8COPiN2SP2GUyLy.jpg",
+      "source": "https://antel.com.bd/product/kingston-kc3000-pcie-40-nvme-m2-512gb",
+      "credit": "Antel — shop product photo",
+      "license": "https://antel.com.bd/product/kingston-kc3000-pcie-40-nvme-m2-512gb",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "ssd-kingston-fury-renegade-g5-1tb-gen5": {
+      "component_id": "ssd-kingston-fury-renegade-g5-1tb-gen5",
+      "url": "https://bits.com.bd/img/540/catalog/items/2398/0.webp.webp",
+      "source": "https://bits.com.bd/product/kingston-fury-renegade-g5-1tb-pcie-5-0-nvme-m-2-ssd",
+      "credit": "Brotherhood IT — shop product photo",
+      "license": "https://bits.com.bd/product/kingston-fury-renegade-g5-1tb-pcie-5-0-nvme-m-2-ssd",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "psu-corsair-cx650-650w-80-plus-bronze": {
+      "component_id": "psu-corsair-cx650-650w-80-plus-bronze",
+      "url": "https://www.dolphin.com.bd/web/image/product.product/63530/image_1024/GAMING%20POWER%20SUPPLY%20CORSAIR%20CX650%20650W%2080%20PLUS%20BRONZE%20NON%20MODULAR?unique=cc85952",
+      "source": "https://www.dolphin.com.bd/shop/pow40-gaming-power-supply-corsair-cx650-650w-80-plus-bronze-non-modular-65440",
+      "credit": "Dolphin Computers — shop product photo",
+      "license": "https://www.dolphin.com.bd/shop/pow40-gaming-power-supply-corsair-cx650-650w-80-plus-bronze-non-modular-65440",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "ssd-corsair-mp700-pro-1tb-gen5": {
+      "component_id": "ssd-corsair-mp700-pro-1tb-gen5",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2026/12/mp700-pro-11-500x500-1.webp",
+      "source": "https://www.premier.com.bd/product/corsair-mp700-pro-1tb-pcie-gen5-nvme-2-0-m-2-ssd/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/corsair-mp700-pro-1tb-pcie-gen5-nvme-2-0-m-2-ssd/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "psu-msi-mag-a650bn-650w-80-plus-bronze": {
+      "component_id": "psu-msi-mag-a650bn-650w-80-plus-bronze",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2025/08/mag-a650bn-01-500x500-1.jpg",
+      "source": "https://www.premier.com.bd/product/msi-mag-a650bn-650w-80-plus-bronze-power-supply-3/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/msi-mag-a650bn-650w-80-plus-bronze-power-supply-3/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "psu-antec-atom-b650-650w-bronze": {
+      "component_id": "psu-antec-atom-b650-650w-bronze",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2024/06/Untitled-244.jpg",
+      "source": "https://www.premier.com.bd/product/antec-atom-b650-650w-80-plus-bronze-power-supply-3/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/antec-atom-b650-650w-80-plus-bronze-power-supply-3/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "psu-antec-atom-b750-750w-bronze": {
+      "component_id": "psu-antec-atom-b750-750w-bronze",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2025/12/atom-b750-01-500x500-1.webp",
+      "source": "https://www.premier.com.bd/product/antec-atom-b750-750w-80-plus-bronze-power-supply/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/antec-atom-b750-750w-80-plus-bronze-power-supply/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "psu-1stplayer-ack-bronze-650w-bronze": {
+      "component_id": "psu-1stplayer-ack-bronze-650w-bronze",
+      "url": "https://bits.com.bd/img/540/catalog/items/2160/0.webp.webp",
+      "source": "https://bits.com.bd/product/1stplayer-ack-bronze-650w-80-bronze-power-supply",
+      "credit": "Brotherhood IT — shop product photo",
+      "license": "https://bits.com.bd/product/1stplayer-ack-bronze-650w-80-bronze-power-supply",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "psu-antec-csk-650dc-650w-bronze-non-modular": {
+      "component_id": "psu-antec-csk-650dc-650w-bronze-non-modular",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2025/12/csk-650dc-650w-01-500x500-1.webp",
+      "source": "https://www.premier.com.bd/product/antec-csk-650dc-650w-80-bronze-non-modular-power-supply/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/antec-csk-650dc-650w-80-bronze-non-modular-power-supply/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "psu-gigabyte-gp-p650g-650w-80-plus-gold": {
+      "component_id": "psu-gigabyte-gp-p650g-650w-80-plus-gold",
+      "url": "https://aristocomputers.com/wp-content/uploads/2025/12/gp-p650g-01-500x500-1.webp",
+      "source": "https://aristocomputers.com/product/gigabyte-gp-p650g-650w-80-plus-gold-atx-power-supply/",
+      "credit": "Aristo Computers — shop product photo",
+      "license": "https://aristocomputers.com/product/gigabyte-gp-p650g-650w-80-plus-gold-atx-power-supply/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "psu-antec-b-series-b650-650w": {
+      "component_id": "psu-antec-b-series-b650-650w",
+      "url": "https://www.khancomputers.com.bd/media/2026/09/antec-b-series-b650-650w-power-supply-front.webp",
+      "source": "https://www.khancomputers.com.bd/product/antec-b-series-b650-650w-power-supply/",
+      "credit": "Khan Computers — shop product photo",
+      "license": "https://www.khancomputers.com.bd/product/antec-b-series-b650-650w-power-supply/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "psu-ocpc-energia-bz650-650w-80-plus-bronze": {
+      "component_id": "psu-ocpc-energia-bz650-650w-80-plus-bronze",
+      "url": "https://www.khancomputers.com.bd/media/2026/10/ocpc-energia-bz650-front.webp",
+      "source": "https://www.khancomputers.com.bd/product/ocpc-energia-bz650-650w-power-supply/",
+      "credit": "Khan Computers — shop product photo",
+      "license": "https://www.khancomputers.com.bd/product/ocpc-energia-bz650-650w-power-supply/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "psu-cougar-atlas-650-650w-bronze-non-modular": {
+      "component_id": "psu-cougar-atlas-650-650w-bronze-non-modular",
+      "url": "https://technologies.sgp1.cdn.digitaloceanspaces.com/products/cougar-atlas650-650w-80-bronze-non-modular-power-supply/f055ba37.webp",
+      "source": "https://www.sumashtechnologies.com/product/cougar-atlas650-650w-80-bronze-non-modular-power-supply",
+      "credit": "Sumash Technologies — shop product photo",
+      "license": "https://www.sumashtechnologies.com/product/cougar-atlas650-650w-80-bronze-non-modular-power-supply",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "ram-corsair-vengeance-lpx-16gb-ddr4-3200mhz": {
+      "component_id": "ram-corsair-vengeance-lpx-16gb-ddr4-3200mhz",
+      "url": "https://www.khancomputers.com.bd/media/2026/09/corsair-vengeance-lpx-16gb-angle.jpg",
+      "source": "https://www.khancomputers.com.bd/product/corsair-vengeance-lpx-16gb-ddr4-3200mhz-ram/",
+      "credit": "Khan Computers — shop product photo",
+      "license": "https://www.khancomputers.com.bd/product/corsair-vengeance-lpx-16gb-ddr4-3200mhz-ram/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "ram-corsair-vengeance-lpx-8gb-ddr4-3200mhz": {
+      "component_id": "ram-corsair-vengeance-lpx-8gb-ddr4-3200mhz",
+      "url": "https://www.khancomputers.com.bd/media/2026/09/corsair-vengeance-lpx-8gb-angle.png",
+      "source": "https://www.khancomputers.com.bd/product/corsair-vengeance-lpx-8gb-3200mhz-ddr4-desktop-ram/",
+      "credit": "Khan Computers — shop product photo",
+      "license": "https://www.khancomputers.com.bd/product/corsair-vengeance-lpx-8gb-3200mhz-ddr4-desktop-ram/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "ram-g-skill-flare-x5-16gb-ddr5-5600mhz": {
+      "component_id": "ram-g-skill-flare-x5-16gb-ddr5-5600mhz",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/ram/G.Skill/G-Skill%20Flare%20X5%2016GB%20DDR5%205600MHz%20Desktop%20RAM%20PC%20House%20Bd-600x600.webp",
+      "source": "https://www.pchouse.com.bd/g.skill-flare-x5-16gb-ddr5-5600mhz-ram",
+      "credit": "PC House — shop product photo",
+      "license": "https://www.pchouse.com.bd/g.skill-flare-x5-16gb-ddr5-5600mhz-ram",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "ram-gskill-ripjaws-s5-16gb-ddr5-5600mhz-cl30": {
+      "component_id": "ram-gskill-ripjaws-s5-16gb-ddr5-5600mhz-cl30",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/ram/G.Skill/G-Skill%20Ripjaws%20S5%2016GB%20DDR5%205600MHz%20CL30%20Desktop%20RAM%20PC%20House%20BD-600x600.webp",
+      "source": "https://www.pchouse.com.bd/g.skill-ripjaws-s5-16gb-ddr5-5600mhz-ram/page-63?tag=team",
+      "credit": "PC House — shop product photo",
+      "license": "https://www.pchouse.com.bd/g.skill-ripjaws-s5-16gb-ddr5-5600mhz-ram/page-63?tag=team",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "ssd-team-mp33-pro-512gb-m-2-gen3-nvme": {
+      "component_id": "ssd-team-mp33-pro-512gb-m-2-gen3-nvme",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/ssd/team/mp33-pro/mp33-pro-001--600x600.webp",
+      "source": "https://www.pchouse.com.bd/team-mp33-pro-512gb-m.2-pcie-gen3-nvme-ssd?page=5&tag=ssd+price",
+      "credit": "PC House — shop product photo",
+      "license": "https://www.pchouse.com.bd/team-mp33-pro-512gb-m.2-pcie-gen3-nvme-ssd?page=5&tag=ssd+price",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "ram-pny-xlr8-epic-x-rgb-16gb-ddr5-6000mhz-cl30": {
+      "component_id": "ram-pny-xlr8-epic-x-rgb-16gb-ddr5-6000mhz-cl30",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2026/03/xlr8-epic-x-rgb-500x500-1.webp",
+      "source": "https://www.premier.com.bd/product/pny-xlr8-epic-x-rgb-16gb-ddr5-6000mhz-cl30-desktop-ram/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/pny-xlr8-epic-x-rgb-16gb-ddr5-6000mhz-cl30-desktop-ram/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "ssd-kingston-kc3000-2tb-gen4": {
+      "component_id": "ssd-kingston-kc3000-2tb-gen4",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/ssd/Kingston/KC3000/kc3000-01--600x600.webp",
+      "source": "https://www.pchouse.com.bd/kingston-kc3000-2tb-nvme-ssd",
+      "credit": "PC House — shop product photo",
+      "license": "https://www.pchouse.com.bd/kingston-kc3000-2tb-nvme-ssd",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "psu-antec-g650-650w-gold-semi-modular": {
+      "component_id": "psu-antec-g650-650w-gold-semi-modular",
+      "url": "https://www.khancomputers.com.bd/media/2026/09/antec-g650-650w-power-supply-front.webp",
+      "source": "https://www.khancomputers.com.bd/product/antec-g650-650w-power-supply/",
+      "credit": "Khan Computers — shop product photo",
+      "license": "https://www.khancomputers.com.bd/product/antec-g650-650w-power-supply/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "psu-acer-ac650-650w-bronze-full-modular": {
+      "component_id": "psu-acer-ac650-650w-bronze-full-modular",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/Acer/Screenshot_3-1-600x600.webp",
+      "source": "https://www.pchouse.com.bd/acer-ac-650-650w-full-modular-80plus-bronze-power-supply?tag=transcend%20825s%20250gb%20bd",
+      "credit": "PC House — shop product photo",
+      "license": "https://www.pchouse.com.bd/acer-ac-650-650w-full-modular-80plus-bronze-power-supply?tag=transcend%20825s%20250gb%20bd",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "case-value-top-twister-360": {
+      "component_id": "case-value-top-twister-360",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/Value-Top/twister-360-01-500x500-500x500.webp",
+      "source": "https://www.skyland.com.bd/value-top-twister-360-gaming-casing",
+      "credit": "Skyland — shop product photo",
+      "license": "https://www.skyland.com.bd/value-top-twister-360-gaming-casing",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "case-antec-vcx300-argb": {
+      "component_id": "case-antec-vcx300-argb",
+      "url": "https://www.syscomputersltd.com/image/cache/catalog/Antec/antec-vcx300-argb-mid-tower-atx-black-gaming-21766033992-550x550.jpg",
+      "source": "https://www.syscomputersltd.com/antec-vcx300-argb-mid-tower-atx-gaming-casing",
+      "credit": "Sys Computers Ltd — shop product photo",
+      "license": "https://www.syscomputersltd.com/antec-vcx300-argb-mid-tower-atx-gaming-casing",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "case-cougar-mx220-rgb": {
+      "component_id": "case-cougar-mx220-rgb",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/Cougar/Cougar%20MX220%20RGB%20Mid%20Tower%20ATX%20Gaming%20Casing%20(1)-500x500.webp",
+      "source": "https://www.skyland.com.bd/cougar-mx220-rgb-mid-tower-gaming-casingc",
+      "credit": "Skyland — shop product photo",
+      "license": "https://www.skyland.com.bd/cougar-mx220-rgb-mid-tower-gaming-casingc",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "monitor-koorui-e2411k-24-144hz": {
+      "component_id": "monitor-koorui-e2411k-24-144hz",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2026/12/p8-max-01-500x500-2.webp",
+      "source": "https://www.premier.com.bd/product/koorui-e2411k-23-8-144hz-fhd-ips-gaming-monitor/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/koorui-e2411k-23-8-144hz-fhd-ips-gaming-monitor/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "monitor-hp-omen-24-23-8-165hz-fhd-ips": {
+      "component_id": "monitor-hp-omen-24-23-8-165hz-fhd-ips",
+      "url": "https://ucp.com.bd/image/cache/catalog/Monitor/HP%20Monitor/omen-24-01-500x500-500x500.webp",
+      "source": "https://ucp.com.bd/hp-omen-24-238-165hz-fhd-ips-gaming-monitor",
+      "credit": "UCP — shop product photo",
+      "license": "https://ucp.com.bd/hp-omen-24-238-165hz-fhd-ips-gaming-monitor",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "case-valuetop-nubia-20f5w-white": {
+      "component_id": "case-valuetop-nubia-20f5w-white",
+      "url": "https://ucp.com.bd/image/cache/catalog/PC%20Components/Casing/value-top-nubia20f5w-gaming-case-500x500.webp",
+      "source": "https://ucp.com.bd/value-top-nubia20f5w-full-tower-micro-atx-white-gaming-case",
+      "credit": "UCP — shop product photo",
+      "license": "https://ucp.com.bd/value-top-nubia20f5w-full-tower-micro-atx-white-gaming-case",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "case-valuetop-t862-200w": {
+      "component_id": "case-valuetop-t862-200w",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2026/05/t862-01-500x500-1.webp",
+      "source": "https://www.premier.com.bd/product/value-top-t862-micro-atx-casing-with-psu/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/value-top-t862-micro-atx-casing-with-psu/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "case-valuetop-t881-200w": {
+      "component_id": "case-valuetop-t881-200w",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2026/05/t881-01-500x500-1.webp",
+      "source": "https://www.premier.com.bd/product/value-top-t881-atx-casing-with-200w-psu/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/value-top-t881-atx-casing-with-200w-psu/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "cooler-deepcool-ak400-wh-performance-air": {
+      "component_id": "cooler-deepcool-ak400-wh-performance-air",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2024/05/images-2.jpg",
+      "source": "https://www.premier.com.bd/product/deepcool-ak400-wh-performance-cpu-air-cooler-2/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/deepcool-ak400-wh-performance-cpu-air-cooler-2/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "cooler-deepcool-ag400-led": {
+      "component_id": "cooler-deepcool-ag400-led",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2024/08/Untitled-397.jpg",
+      "source": "https://www.premier.com.bd/product/deepcool-ag400-led-120mm-cpu-cooler-3/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/deepcool-ag400-led-120mm-cpu-cooler-3/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "cooler-thermaltake-toughair-510": {
+      "component_id": "cooler-thermaltake-toughair-510",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2023/09/toughair-510-01-500x500-1.jpg",
+      "source": "https://www.premier.com.bd/product/thermaltake-toughair-510-180w-tdp-cpu-cooler/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/thermaltake-toughair-510-180w-tdp-cpu-cooler/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "cooler-xigmatek-killer-pro-arctic-120mm": {
+      "component_id": "cooler-xigmatek-killer-pro-arctic-120mm",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2023/10/air-killer-pro-arctic-01-500x500-1.jpg",
+      "source": "https://www.premier.com.bd/product/xigmatek-air-killer-pro-arctic-argb-cpu-air-cooler-2/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/xigmatek-air-killer-pro-arctic-argb-cpu-air-cooler-2/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "cooler-thermaltake-toughair-710-dual-tower": {
+      "component_id": "cooler-thermaltake-toughair-710-dual-tower",
+      "url": "https://ucp.com.bd/image/cache/catalog/All%20Products/CPU%20Cooler/Thermaltek/toughair-710-01-500x500-500x500.webp",
+      "source": "https://ucp.com.bd/thermaltake-toughair-710-dual-tower-cpu-air-cooler-9843",
+      "credit": "UCP — shop product photo",
+      "license": "https://ucp.com.bd/thermaltake-toughair-710-dual-tower-cpu-air-cooler-9843",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "cooler-1stplayer-cc-240-argb-liquid-black": {
+      "component_id": "cooler-1stplayer-cc-240-argb-liquid-black",
+      "url": "https://ucp.com.bd/image/cache/catalog/All%20Products/CPU%20Cooler/1stPlayer/cc-240-01-500x500-500x500.webp",
+      "source": "https://ucp.com.bd/1stplayer-cc-240-argb-liquid-cooler",
+      "credit": "UCP — shop product photo",
+      "license": "https://ucp.com.bd/1stplayer-cc-240-argb-liquid-cooler",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "monitor-msi-g244f-e2-23-8-fhd-rapid-ips-180hz": {
+      "component_id": "monitor-msi-g244f-e2-23-8-fhd-rapid-ips-180hz",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2024/05/Untitled-398.jpg",
+      "source": "https://www.premier.com.bd/product/msi-g244f-e2-23-8-inch-fhd-rapid-ips-180hz-gaming-monitor-2/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/msi-g244f-e2-23-8-inch-fhd-rapid-ips-180hz-gaming-monitor-2/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "monitor-koorui-g2421v-23-8-qhd-180hz": {
+      "component_id": "monitor-koorui-g2421v-23-8-qhd-180hz",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2026/12/g2421v-01-500x500-1.webp",
+      "source": "https://www.premier.com.bd/product/koorui-g2421v-23-8-180hz-1ms-qhd-ips-gaming-monitor/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/koorui-g2421v-23-8-180hz-1ms-qhd-ips-gaming-monitor/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "monitor-philips-evnia-24m2n3200a-24-fhd-180hz-ips": {
+      "component_id": "monitor-philips-evnia-24m2n3200a-24-fhd-180hz-ips",
+      "url": "https://ucp.com.bd/image/cache/catalog/Monitor/Philips/evnia-24m2n3200a-01-500x500-500x500.webp",
+      "source": "https://ucp.com.bd/philips-evnia-24m2n3200a-24-180hz-05ms-fhd-ips-gaming-monitor",
+      "credit": "UCP — shop product photo",
+      "license": "https://ucp.com.bd/philips-evnia-24m2n3200a-24-180hz-05ms-fhd-ips-gaming-monitor",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "monitor-asus-tuf-vg249q3r-24-180hz": {
+      "component_id": "monitor-asus-tuf-vg249q3r-24-180hz",
+      "url": "https://ucp.com.bd/image/cache/catalog/Monitor/Asus%20Monitor/tuf-gaming-vg249q3r-01-500x500-500x500.webp",
+      "source": "https://ucp.com.bd/asus-tuf-gaming-vg249q3r-24-full-hd-180hz-ips-gaming-monitor",
+      "credit": "UCP — shop product photo",
+      "license": "https://ucp.com.bd/asus-tuf-gaming-vg249q3r-24-full-hd-180hz-ips-gaming-monitor",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "monitor-lg-24u411a-b-24-120hz": {
+      "component_id": "monitor-lg-24u411a-b-24-120hz",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2026/03/24u411a-b-01-500x500-1.webp",
+      "source": "https://www.premier.com.bd/product/lg-24u411a-b-24-fhd-120hz-ips-monitor/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/lg-24u411a-b-24-fhd-120hz-ips-monitor/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "hdd-seagate-barracuda-2tb-7200rpm": {
+      "component_id": "hdd-seagate-barracuda-2tb-7200rpm",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2023/08/2tb-7200rpm-1-500x500-1.jpg",
+      "source": "https://www.premier.com.bd/product/seagate-barracuda-2tb-7200rpm-sata-3-5-inch-hdd-3/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/seagate-barracuda-2tb-7200rpm-sata-3-5-inch-hdd-3/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "hdd-seagate-barracuda-2tb-3-5": {
+      "component_id": "hdd-seagate-barracuda-2tb-3-5",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2023/08/2tb-7200rpm-1-500x500-1.jpg",
+      "source": "https://www.premier.com.bd/product/seagate-barracuda-2tb-7200rpm-sata-3-5-inch-hdd-3/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/seagate-barracuda-2tb-7200rpm-sata-3-5-inch-hdd-3/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "hdd-seagate-barracuda-4tb-3-5": {
+      "component_id": "hdd-seagate-barracuda-4tb-3-5",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2023/08/4tb-500x500-1.jpg",
+      "source": "https://www.premier.com.bd/product/seagate-barracuda-4tb-sata-3-5-inch-hdd-2/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/seagate-barracuda-4tb-sata-3-5-inch-hdd-2/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "hdd-seagate-barracuda-6tb-3-5-desktop": {
+      "component_id": "hdd-seagate-barracuda-6tb-3-5-desktop",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2023/08/barracuda-6tb-01-500x500-1.jpg",
+      "source": "https://www.premier.com.bd/product/seagate-barracuda-6tb-3-5-inch-desktop-hdd-2/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/seagate-barracuda-6tb-3-5-inch-desktop-hdd-2/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "hdd-seagate-barracuda-6tb": {
+      "component_id": "hdd-seagate-barracuda-6tb",
+      "url": "https://www.premier.com.bd/wp-content/uploads/2023/08/barracuda-6tb-01-500x500-1.jpg",
+      "source": "https://www.premier.com.bd/product/seagate-barracuda-6tb-3-5-inch-desktop-hdd-2/",
+      "credit": "Premier Computer — shop product photo",
+      "license": "https://www.premier.com.bd/product/seagate-barracuda-6tb-3-5-inch-desktop-hdd-2/",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "hdd-seagate-barracuda-8tb-3-5-desktop": {
+      "component_id": "hdd-seagate-barracuda-8tb-3-5-desktop",
+      "url": "https://ucp.com.bd/image/cache/catalog/All%20Products/Hard%20Disk/barracuda-8tb-001-500x500-500x500.webp",
+      "source": "https://ucp.com.bd/seagate-barracuda-8tb-35-inch-desktop-hdd",
+      "credit": "UCP — shop product photo",
+      "license": "https://ucp.com.bd/seagate-barracuda-8tb-35-inch-desktop-hdd",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "cooler-deepcool-ak400": {
+      "component_id": "cooler-deepcool-ak400",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/Deepcool/ak400-01-500x500-500x500.webp",
+      "source": "https://www.skyland.com.bd/deepcool-ak400-cpu-air-cooler",
+      "credit": "Skyland — shop product photo",
+      "license": "https://www.skyland.com.bd/deepcool-ak400-cpu-air-cooler",
+      "approved": true,
+      "changes": "Shop product photo; attribution and product link kept, no watermark removed"
     }
   }
 }

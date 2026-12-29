@@ -27,7 +27,7 @@ const catLabel = id => (C.CATEGORIES.find(c => c.id === id) || {}).label || id;
 const state = {
   data: null, byId: {}, category: 'all', query: '', sort: 'shops',
   inStockOnly: false, shown: PAGE, selection: {}, pickerSlot: null, pickerShown: PAGE,
-  lastView: 'home', priceUpdates: [], updatesFilter: 'all', updatesQuery: '', brand: '', min: '', max: '', images: {}, favourites: [], savedBuilds: [], compareIds: [], budget: null, detailId: null, historyDays: 30, historyShop: '', bundleOnly: false, bundleExpanded: false,
+  lastView: 'home', priceUpdates: [], updatesFilter: 'all', updatesQuery: '', brand: '', min: '', max: '', images: {}, favourites: [], savedBuilds: [], compareIds: [], budget: null, detailId: null, historyDays: 30, historyShop: '', bundleOnly: false, bundleExpanded: false, bundleList: [],
 };
 
 /* ---------- build persistence / share ---------- */
@@ -172,27 +172,39 @@ function renderHome() {
     `${totalOffers.toLocaleString('en-IN')} prices${updated ? ' · updated ' + updated : ''}`;
   const featured = state.query&&!state.bundleOnly ? (list.find(c => C.cheapestOffer(c)) || list[0]) : null;
   $('#bundle-only').setAttribute('aria-pressed',String(state.bundleOnly));
-  renderBundles(list);
+  const bundleShown=renderBundles(list)||0;
   $('#featured').innerHTML = featured ? featuredCard(featured) : '';
   $('#list-title').textContent = state.query
     ? `“${state.query}” — ${list.length}টি পাওয়া গেছে`
     : state.bundleOnly?'Components with PC bundle offers':(state.category === 'all' ? 'সব Components' : catLabel(state.category));
   const rest = list.filter(c => c !== featured);
   $('#list').innerHTML = rest.slice(0, state.shown).map(miniCard).join('');
-  $('#list-empty').hidden = list.length > 0;
+  $('#list-empty').hidden = list.length > 0 || bundleShown > 0;
   const more = $('#load-more');
   more.hidden = rest.length <= state.shown;
   more.textContent = `আরো দেখুন (${rest.length - state.shown}টি বাকি)`;
   renderBuildSummary();
 }
+function bundleTypeLabel(t){return t==='full-pc'?'Combo PC':t==='combo'?'Component combo':'PC bundle only'}
 function renderBundles(list){
  const root=$('#bundle-discovery');
- const offers=I.bundleOffers(list,state.inStockOnly).filter(({o})=>!state.bundleOnly||((state.min===''||o.price>=Number(state.min))&&(state.max===''||o.price<=Number(state.max))));
+ const bundleQuery=I.isBundleQuery(state.query);
+ // Bundle section is global: category/search filters must not hide bundle
+ // offers. Query text (minus bundle/combo words) still narrows by product.
+ let offers=I.mergeBundleOffers(state.data.components,state.bundleList,state.inStockOnly);
+ offers=offers.filter(r=>I.bundleMatches(r,state.query));
+ if(state.category!=='all'&&!state.bundleOnly&&!bundleQuery)offers=offers.filter(r=>r.c&&r.c.category===state.category);
+ if(state.brand)offers=offers.filter(r=>r.c&&r.c.brand===state.brand);
+ offers=offers.filter(r=>(state.min===''||r.price>=Number(state.min))&&(state.max===''||r.price<=Number(state.max)));
+ const total=I.mergeBundleOffers(state.data.components,state.bundleList,false).length;
+ const chip=$('#bundle-only'); if(chip)chip.textContent=`PC bundle offers (${total})`;
  root.hidden=!offers.length;
- if(!offers.length){root.innerHTML='';return}
- const shown=state.bundleExpanded||state.bundleOnly?offers:offers.slice(0,3);
- root.innerHTML=`<div class="bundle-heading"><div><div class="eyebrow">CONDITIONAL DEALS</div><h2>PC Bundle Offers <span class="bundle-count">${offers.length}</span></h2><p>Special component prices with a full PC or qualifying purchase. Not stand-alone prices.</p></div>${!state.bundleOnly&&offers.length>3?`<button class="btn ghost" data-bundle-expand aria-expanded="${state.bundleExpanded}">${state.bundleExpanded?'Show less':'View all '+offers.length}</button>`:''}</div>
- <div class="bundle-grid">${shown.map(({c,o})=>`<article class="bundle-card"><div class="bundle-top"><span class="bundle-badge">PC bundle only</span><span class="hint">${o.stock_label==='in'?'Listed in stock':'Verify stock'}</span></div><div class="bundle-part">${art(c)}<div><button class="bundle-name" data-detail="${esc(c.id)}">${esc(c.name)}</button><p class="muted">${esc(o.shop)} · ${esc(catLabel(c.category))}</p></div></div><div class="bundle-price"><strong>${taka(o.price)}</strong><span>Conditional price</span></div><p class="bundle-note">Checked ${esc(I.dateKey(o.checked_at)||'unknown')}. Confirm required parts and full package cost with seller.</p><div class="bundle-actions"><button class="btn ghost" data-detail="${esc(c.id)}">Compare prices</button>${I.safeHttps(o.url)?`<a class="btn black" href="${esc(I.safeHttps(o.url))}" target="_blank" rel="noopener nofollow">Shop offer ↗</a>`:''}</div></article>`).join('')}</div>`;
+ if(!offers.length){root.innerHTML='';return 0}
+ const showAll=state.bundleExpanded||state.bundleOnly||bundleQuery;
+ const shown=showAll?offers:offers.slice(0,6);
+ root.innerHTML=`<div class="bundle-heading"><div><div class="eyebrow">CONDITIONAL DEALS</div><h2>PC Bundle Offers <span class="bundle-count">${offers.length}</span></h2><p>Bundle-only component prices, component combos and combo PCs. Not stand-alone prices — never counted as cheapest or in build totals.</p></div>${!showAll&&offers.length>6?`<button class="btn ghost" data-bundle-expand aria-expanded="${state.bundleExpanded}">View all ${offers.length}</button>`:state.bundleExpanded?`<button class="btn ghost" data-bundle-expand aria-expanded="true">Show less</button>`:''}</div>
+ <div class="bundle-grid">${shown.map(r=>`<article class="bundle-card"><div class="bundle-top"><span class="bundle-badge">${esc(bundleTypeLabel(r.type))}</span><span class="hint">${r.stock_label==='in'?'Listed in stock':'Verify stock'}</span></div><div class="bundle-part">${r.c?art(r.c):icon('cpu')}<div>${r.c?`<button class="bundle-name" data-detail="${esc(r.c.id)}">${esc(r.title)}</button>`:`<span class="bundle-name">${esc(r.title)}</span>`}<p class="muted">${esc(r.shop)}${r.c?' · '+esc(catLabel(r.c.category)):''}</p></div></div><div class="bundle-price"><strong>${taka(r.price)}</strong><span>${r.type==='conditional'?'Conditional price':'Bundle price'}${r.regular_price?' · Regular '+taka(r.regular_price):''}</span></div>${r.includes&&r.includes.length?`<ul class="bundle-includes">${r.includes.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<p class="bundle-note">${esc(r.note||'Confirm required parts and full package cost with seller.')} Checked ${esc(r.checked_at||'unknown')}.${r.warranty?' Warranty: '+esc(r.warranty)+'.':''}</p><div class="bundle-actions">${r.c?`<button class="btn ghost" data-detail="${esc(r.c.id)}">Compare prices</button>`:''}${r.url?`<a class="btn black" href="${esc(r.url)}" target="_blank" rel="noopener nofollow">Shop offer ↗</a>`:''}</div></article>`).join('')}</div>`;
+ return offers.length;
 }
 function renderReadyBuilds() {
   const tiers = C.readyBuilds(state.data.components);
@@ -603,6 +615,7 @@ async function boot() {
   state.data.shops = state.data.shops || [];
   for (const c of state.data.components) state.byId[c.id] = c;
   try{const ir=await fetch('data/product-images.json');if(ir.ok)state.images=(await ir.json()).images||{}}catch{}
+  try{const br=await fetch('data/bundle-offers.json');if(br.ok)state.bundleList=(await br.json()).offers||[]}catch{state.bundleList=[]}
   loadBuild(); bind(); bindIntelligence(); renderHome(); renderImageCredits(); renderBuild(); setTimeout(renderReadyBuilds,60);
   const view = new URLSearchParams(location.search).get('view');
   if (['home', 'build', 'compare', 'updates', 'profile'].includes(view)) switchView(view);
@@ -634,7 +647,7 @@ function loadPreferences(){
 function art(c){
   const img=I.allowedImage(state.images[c.id]||c.image,c.id);
   if(!img)return icon(c.category).replace('class="iconbox"','class="iconbox placeholder-art"').replace('</svg></span>','</svg><small>Photo unavailable</small></span>');
-  return `<span class="product-art"><img src="${esc(img.url)}" alt="${esc(c.name)}" width="120" height="120" loading="lazy" decoding="async" referrerpolicy="no-referrer" title="${esc(img.credit)}">${icon(c.category)}</span>`;
+  return `<span class="product-art"><img src="${esc(img.url)}" alt="${esc(c.name)}" width="120" height="120" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" title="${esc(img.credit)}">${icon(c.category)}</span>`;
 }
 function imageCredit(c){const im=I.allowedImage(state.images[c.id]||c.image,c.id);return im?`<a class="source-credit" href="${esc(im.source)}" target="_blank" rel="noopener noreferrer">Photo source: ${esc(im.credit)}</a><a class="source-credit" href="${esc(im.license)}" target="_blank" rel="noopener noreferrer">License</a><span class="source-credit">${esc(im.changes)}</span>`:'<span class="source-credit">Exact-model photo not available. Category illustration only.</span>'}
 function renderMarket(){

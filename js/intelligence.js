@@ -65,5 +65,29 @@ function bundleOffers(components, confirmedOnly=false){
  return components.flatMap(c=>(c.offers||[]).filter(o=>o.bundle===true&&validPrice(o.price)&&o.stock!==false&&o.stock!=='out_of_stock'&&o.stock_label!=='out'&&(!confirmedOnly||o.stock_label==='in')).map(o=>({c,o})))
  .sort((a,b)=>Number(b.o.stock_label==='in')-Number(a.o.stock_label==='in')||a.o.price-b.o.price||a.c.name.localeCompare(b.c.name));
 }
-return{bundleOffers,dateKey,ageDays,safeHttps,allowedImage,historyPoints,trackedLow,marketStats,bestDeal,priceFilter,compareRows,watchMatches,normalizeCatalog,remapHistory}
+// Merge catalog bundle offers with standalone verified bundle/combo listings
+// (data/bundle-offers.json). Dedupes same shop+URL+price. Bundle prices are
+// conditional and must never act as standalone/BEST prices.
+function mergeBundleOffers(components, standalone, confirmedOnly=false){
+ const rows=bundleOffers(components,confirmedOnly).map(({c,o})=>({c,title:c.name,shop:o.shop,price:o.price,regular_price:o.regular_price||null,stock_label:o.stock_label||'unknown',url:o.url||null,checked_at:o.checked_at||null,type:'conditional',includes:[c.name],note:'Seller-flagged conditional/bundle offer — confirm terms with the shop.',component_id:c.id}));
+ const byId=new Map((components||[]).map(c=>[c.id,c]));
+ const seen=new Set(rows.map(r=>[r.shop,r.url,r.price].join('|')));
+ for(const b of standalone||[]){
+  if(!b||!validPrice(b.price)||!b.title||!b.shop||b.stock_label==='out')continue;
+  if(confirmedOnly&&b.stock_label!=='in')continue;
+  const key=[b.shop,b.url,b.price].join('|'); if(seen.has(key))continue; seen.add(key);
+  rows.push({c:b.component_id?byId.get(b.component_id)||null:null,title:String(b.title),shop:String(b.shop),price:b.price,regular_price:validPrice(b.regular_price)?b.regular_price:null,stock_label:b.stock_label==='in'?'in':'unknown',url:safeHttps(b.url),checked_at:dateKey(b.checked_at),type:b.type||'combo',includes:Array.isArray(b.includes)?b.includes.map(String):[],note:String(b.note||''),warranty:b.warranty||null,component_id:b.component_id||null});
+ }
+ return rows.sort((a,b)=>Number(b.stock_label==='in')-Number(a.stock_label==='in')||a.price-b.price||a.title.localeCompare(b.title));
+}
+const BUNDLE_WORDS=/(\b(bundle|combo|package|bandel)\b|বান্ডেল|কম্বো|প্যাকেজ)/i;
+function isBundleQuery(q){return BUNDLE_WORDS.test(String(q||''))}
+function bundleMatches(row,q){
+ const query=String(q||'').trim().toLowerCase(); if(!query)return true;
+ const rest=query.replace(BUNDLE_WORDS,'').replace(/\s+/g,' ').trim();
+ if(!rest)return true;
+ const hay=(row.title+' '+row.shop+' '+(row.includes||[]).join(' ')+' '+(row.c?row.c.name+' '+row.c.category:'')).toLowerCase();
+ return rest.split(' ').every(t=>hay.includes(t));
+}
+return{bundleOffers,mergeBundleOffers,isBundleQuery,bundleMatches,dateKey,ageDays,safeHttps,allowedImage,historyPoints,trackedLow,marketStats,bestDeal,priceFilter,compareRows,watchMatches,normalizeCatalog,remapHistory}
 });

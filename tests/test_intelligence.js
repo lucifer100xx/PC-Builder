@@ -58,3 +58,18 @@ assert.equal(intel.bundleMatches(merged[1],'bundle'),true);
 assert.equal(intel.bundleMatches(merged[1],'5600g combo'),true);
 assert.equal(intel.bundleMatches(merged[1],'intel bundle'),false);
 console.log('Verified bundle merge, dedupe and bundle search matching.');
+
+// Seller previews are source links, not claims of a reusable license.
+const sellerPhoto={component_id:'test',approved:true,source_type:'seller',source_title:'Sample exact model',url:'https://example.com/model.webp',source:'https://example.com/model',credit:'Example'};
+assert.equal(I.allowedImage(sellerPhoto,'test').license,null);
+assert.equal(I.allowedImage(sellerPhoto,'test').seller,true);
+assert.equal(I.allowedImage({...sellerPhoto,url:'https://other.example/model.webp'},'test'),null);
+assert.equal(I.allowedImage({...sellerPhoto,source_title:''},'test'),null);
+const fs=require('node:fs'),path=require('node:path');
+for(const [id,photo] of Object.entries(images)){
+ assert.ok(I.allowedImage(photo,id),id);
+ if(photo.local_url)assert.ok(fs.existsSync(path.join(__dirname,'..',photo.local_url)),photo.local_url);
+}
+const index=require('../data/index.json');
+assert.deepEqual(index.parts.flatMap(f=>require('../data/'+f)),catalog.components);
+console.log('Verified seller-preview attribution, local images and snapshot parity.');

@@ -595,6 +595,7 @@ function bind() {
 async function boot() {
   bindRequestForm();
   loadPreferences();
+  $('#theme-select').onchange=e=>applyTheme(e.target.value,true);
   try {
     const res = await fetch('data/index.json');
     if (!res.ok) throw new Error(res.status);
@@ -639,20 +640,32 @@ function loadPreferences(){
   state.favourites=Array.isArray(fav)?fav.filter(x=>x&&typeof x.id==='string').slice(0,500):[];
   state.savedBuilds=Array.isArray(builds)?builds.filter(x=>x&&typeof x.id==='string'&&typeof x.name==='string'&&typeof x.encoded==='string').slice(0,50):[];
   state.budget=Number(getLocal('pcbuilder-v2-budget',0))||null;
-  const theme=getLocal('pcbuilder-v2-theme','light');
-  document.documentElement.dataset.theme=theme==='dark'?'dark':'light';
-  $('#theme-toggle').setAttribute('aria-pressed',String(theme==='dark'));
+  applyTheme(getLocal('pcbuilder-v2-theme','atelier'));
   $('#build-budget').value=state.budget||'';
 }
-function art(c){
-  const img=I.allowedImage(state.images[c.id]||c.image,c.id);
-  if(!img)return icon(c.category).replace('class="iconbox"','class="iconbox placeholder-art"').replace('</svg></span>','</svg><small>Photo unavailable</small></span>');
-  return `<span class="product-art"><img src="${esc(img.url)}" alt="${esc(c.name)}" width="120" height="120" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" title="${esc(img.credit)}">${icon(c.category)}</span>`;
+function applyTheme(value, persist=false){
+ const theme=value==='marketplace'?'marketplace':'atelier';
+ document.documentElement.dataset.theme=theme;
+ $('#theme-select').value=theme;
+ const photo=$('#hero-photo');
+ photo.src=theme==='marketplace'?'assets/design/marketplace.webp':'assets/design/atelier.webp';
+ photo.alt=theme==='marketplace'?'Illustrative arrangement of PC hardware':'Illustrative desktop PC build';
+ $('meta[name=theme-color]').content=theme==='marketplace'?'#b84512':'#252525';
+ if(persist)putLocal('pcbuilder-v2-theme',theme);
 }
-function imageCredit(c){const im=I.allowedImage(state.images[c.id]||c.image,c.id);return im?`<a class="source-credit" href="${esc(im.source)}" target="_blank" rel="noopener noreferrer">Photo source: ${esc(im.credit)}</a><a class="source-credit" href="${esc(im.license)}" target="_blank" rel="noopener noreferrer">License</a><span class="source-credit">${esc(im.changes)}</span>`:'<span class="source-credit">Exact-model photo not available. Category illustration only.</span>'}
+function categoryArt(cat){
+ const valid=Object.prototype.hasOwnProperty.call(ICONS,cat)?cat:'cpu';
+ return `<span class="category-photo"><img src="assets/design/categories/${valid}.webp" alt="" width="160" height="160" loading="lazy" decoding="async"><small>Illustration</small></span>`;
+}
+function art(c){
+ const img=I.allowedImage(state.images[c.id]||c.image,c.id);
+ if(!img)return `<span class="product-art category-only">${categoryArt(c.category)}</span>`;
+ return `<span class="product-art"><img class="exact-photo" src="${esc(img.url)}" alt="${esc(c.name)}" width="120" height="120" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" title="${esc(img.credit)}">${categoryArt(c.category)}</span>`;
+}
+function imageCredit(c){const im=I.allowedImage(state.images[c.id]||c.image,c.id);return im?`<a class="source-credit" href="${esc(im.source)}" target="_blank" rel="noopener noreferrer">Photo source: ${esc(im.credit)}</a>${im.license?`<a class="source-credit" href="${esc(im.license)}" target="_blank" rel="noopener noreferrer">License</a>`:'<span class="source-credit">Seller photo preview; reuse license not asserted.</span>'}<span class="source-credit">${esc(im.changes)}</span>`:'<span class="source-credit">Exact-model photo not available. AI-generated category illustration only.</span>'}
 function renderMarket(){
   const filtered=state.bundleOnly||state.query||state.category!=='all'||state.brand||state.min||state.max||state.inStockOnly;
-  $('#market-overview').hidden=!!filtered;$('#market-deal').hidden=!!filtered;
+  $('#market-overview').hidden=!!filtered;$('#market-deal').hidden=!!filtered;$('#design-hero').hidden=!!filtered;$('#feature-strip').hidden=!!filtered;
   if(filtered)return;
   const today=todayDhaka(),last=I.dateKey(state.data.generated_at),m=I.marketStats(state.priceUpdates,last||today);
   const age=I.ageDays(state.data.generated_at,today);
@@ -693,7 +706,7 @@ function rerenderCurrent(){
 function bindIntelligence(){
  const brands=[...new Set(state.data.components.map(x=>x.brand).filter(Boolean))].sort();
  $('#brand-filter').innerHTML='<option value="">All brands</option>'+brands.map(b=>`<option value="${esc(b)}">${esc(b)}</option>`).join('');
- $('#theme-toggle').onclick=()=>{const dark=document.documentElement.dataset.theme!=='dark';document.documentElement.dataset.theme=dark?'dark':'light';putLocal('pcbuilder-v2-theme',dark?'dark':'light');$('#theme-toggle').setAttribute('aria-pressed',String(dark))};
+
  $('#filter-open').onclick=()=>{$('#filter-sheet').hidden=false;$('#brand-filter').focus()};
  $('#filter-close').onclick=()=>{$('#filter-sheet').hidden=true;$('#filter-open').focus()};
  $('#filter-sheet').onclick=e=>{if(e.target.id==='filter-sheet')$('#filter-close').click()};
@@ -720,7 +733,7 @@ function bindIntelligence(){
   if(e.target.id==='history-shop'||e.target.id==='history-days'){state.historyShop=$('#history-shop').value;state.historyDays=Number($('#history-days').value);showDetail(state.detailId,true)}
   if(e.target.matches('[data-target]')){const w=state.favourites.find(x=>x.id===e.target.dataset.target);if(w){const n=Number(e.target.value);w.target=Number.isFinite(n)&&n>0&&n<=2000000?n:null;putLocal('pcbuilder-v2-favourites',state.favourites);renderSaved()}}
  });
- document.addEventListener('error',e=>{if(e.target instanceof HTMLImageElement&&e.target.closest('.product-art'))e.target.closest('.product-art').classList.add('missing')},true);
+ document.addEventListener('error',e=>{if(e.target instanceof HTMLImageElement&&e.target.classList.contains('exact-photo')&&e.target.closest('.product-art'))e.target.closest('.product-art').classList.add('missing')},true);
 }
 
-function renderImageCredits(){const credits=Object.entries(state.images).filter(([id,v])=>I.allowedImage(v,id));const node=$('#photo-credits');node.innerHTML=credits.map(([id,v])=>`<p>${esc(state.byId[id]?.name||id)}: <a href="${esc(v.source)}" rel="noopener noreferrer" target="_blank">${esc(v.credit)}</a> · <a href="${esc(v.license)}" rel="noopener noreferrer" target="_blank">License</a> · ${esc(v.changes||'Unmodified')}</p>`).join('');}
+function renderImageCredits(){const credits=Object.entries(state.images).filter(([id,v])=>I.allowedImage(v,id));const node=$('#photo-credits');node.innerHTML=credits.map(([id,v])=>`<p>${esc(state.byId[id]?.name||id)}: <a href="${esc(v.source)}" rel="noopener noreferrer" target="_blank">${esc(v.credit)}</a> · ${v.license?`<a href="${esc(v.license)}" rel="noopener noreferrer" target="_blank">License</a>`:"Seller preview (reuse license not asserted)"} · ${esc(v.changes||'Unmodified')}</p>`).join('');}

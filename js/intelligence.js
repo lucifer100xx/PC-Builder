@@ -7,9 +7,19 @@ const validPrice=n=>typeof n==='number'&&Number.isFinite(n)&&n>0;
 function ageDays(checked,now){let d=dateKey(checked),n=dateKey(now);if(!d||!n)return null;let a=(Date.parse(n)-Date.parse(d))/DAY;return Number.isFinite(a)&&a>=0?Math.floor(a):null}
 function safeHttps(value){try{const u=new URL(value);return u.protocol==='https:'&&!u.username&&!u.password?u.href:null}catch{return null}}
 function allowedImage(image,id){
-  if(!image||image.component_id!==id||image.approved!==true||!image.source||!image.credit||!image.license)return null;
+  if(!image||image.component_id!==id||image.approved!==true||!image.source||!image.credit)return null;
   const url=safeHttps(image.url),source=safeHttps(image.source);
-  const license=safeHttps(image.license);const local=/^[a-z0-9-]+$/.test(id)&&image.local_url==='assets/products/'+id+'.webp'?image.local_url:null;return url&&source&&license?{url:local||url,source,license,credit:String(image.credit).slice(0,100),changes:String(image.changes||"Unmodified").slice(0,150)}:null
+  if(!url||!source)return null;
+  const license=safeHttps(image.license);
+  // A seller-hosted public preview is NOT a CC license. Restrict new previews to
+  // the same seller hostname as the verified listing; no arbitrary external images.
+  const seller=image.source_type==='seller';
+  if(seller&&(!image.source_title||new URL(url).hostname!==new URL(source).hostname))return null;
+  if(!seller&&!license)return null;
+  const local=!seller&&/^[a-z0-9-]+$/.test(id)&&image.local_url==='assets/products/'+id+'.webp'?image.local_url:null;
+  // Legacy seller links used the listing URL as “license”. Do not present that as a license.
+  const realLicense=license&&new URL(license).hostname==='creativecommons.org'?license:null;
+  return {url:local||url,source,license:realLicense,credit:String(image.credit).slice(0,100),changes:String(image.changes||"Unmodified").slice(0,150),seller:seller||!realLicense};
 }
 function historyPoints(component,entries,shop,windowDays,now){
   const n=dateKey(now);if(!n)return [];

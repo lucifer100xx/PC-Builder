@@ -716,6 +716,956 @@
       "license": "https://www.skyland.com.bd/deepcool-ak400-cpu-air-cooler",
       "approved": true,
       "changes": "Shop product photo; attribution and product link kept, no watermark removed"
+    },
+    "psu-antec-g750-750w-gold-semi-modular": {
+      "component_id": "psu-antec-g750-750w-gold-semi-modular",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.startech.com.bd/image/cache/catalog/power-supply/antec/g750/g750-01-1200x630.webp",
+      "source": "https://www.startech.com.bd/antec-g750-750w-80-plus-gold-power-supply",
+      "credit": "Star Tech — product photo preview",
+      "source_title": "Antec G750 750W 80 Plus Gold Power Supply Price in Bangladesh",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "cpu-amd-ryzen-5-8400f": {
+      "component_id": "cpu-amd-ryzen-5-8400f",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-5-8400f/ryzen-5-8400f-01-1200x630.webp",
+      "source": "https://www.startech.com.bd/amd-ryzen-5-8400f-processor",
+      "credit": "Star Tech — product photo preview",
+      "source_title": "AMD Ryzen 5 8400F Processor Price in Bangladesh | Star Tech",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "psu-gigabyte-p550ss-550w-silver-atx": {
+      "component_id": "psu-gigabyte-p550ss-550w-silver-atx",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.startech.com.bd/image/cache/catalog/power-supply/gigabyte/p550ss/p550ss-01-1200x630.webp",
+      "source": "https://www.startech.com.bd/gigabyte-p550ss-550w-80-plus-silver-power-supply",
+      "credit": "Star Tech — product photo preview",
+      "source_title": "Gigabyte P550SS 550W 80 Plus Silver Power Supply Price in Bangladesh",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "psu-1stplayer-ack-bronze-750w-bronze": {
+      "component_id": "psu-1stplayer-ack-bronze-750w-bronze",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.startech.com.bd/image/cache/catalog/power-supply/1stplayer/ack-bronze-650w/ack-bronze-650w-01-1200x630.webp",
+      "source": "https://www.startech.com.bd/1stplayer-ack-bronze-750w-power-supply",
+      "credit": "Star Tech — product photo preview",
+      "source_title": "1STPLAYER ACK Bronze 750W Power Supply Price in Bangladesh | Star Tech",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "ssd-ocpc-mfl-300-512gb-m-2-nvme": {
+      "component_id": "ssd-ocpc-mfl-300-512gb-m-2-nvme",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.startech.com.bd/image/cache/catalog/ssd/ocpc/mfl-300/mfl-300-01-1200x630.webp",
+      "source": "https://www.startech.com.bd/ocpc-mfl-300-512gb-ssd",
+      "credit": "Star Tech — product photo preview",
+      "source_title": "OCPC MFL-300 512GB M.2 NVMe SSD Price in Bangladesh | Star Tech",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "cpu-amd-ryzen-7-7700x": {
+      "component_id": "cpu-amd-ryzen-7-7700x",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-7-7700x/ryzen-7-7700x-01-1200x630.webp",
+      "source": "https://www.startech.com.bd/amd-ryzen-7-7700x-processor",
+      "credit": "Star Tech — product photo preview",
+      "source_title": "AMD Ryzen 7 7700X Processor Price in Bangladesh | Star Tech",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "case-antec-ax65-argb": {
+      "component_id": "case-antec-ax65-argb",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.startech.com.bd/image/cache/catalog/casing/antec/ax65-argb/ax65-argb-01-1200x630.webp",
+      "source": "https://www.startech.com.bd/antec-ax65-argb-mid-tower-casing",
+      "credit": "Star Tech — product photo preview",
+      "source_title": "Antec AX65 ARGB Mid Tower Gaming Casing Price in Bangladesh",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "ssd-team-mp33-pro-1tb-m-2-gen3-nvme": {
+      "component_id": "ssd-team-mp33-pro-1tb-m-2-gen3-nvme",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.startech.com.bd/image/cache/catalog/ssd/team/mp33-pro/mp33-pro-20-1200x630.jpg",
+      "source": "https://www.startech.com.bd/team-mp33-pro-1tb-pcie-nvme-ssd",
+      "credit": "Star Tech — product photo preview",
+      "source_title": "Team MP33 PRO 1TB M.2 PCIe Gen3 NVMe SSD Price in Bangladesh",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "cpu-amd-ryzen-5-7600": {
+      "component_id": "cpu-amd-ryzen-5-7600",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-5-7600/ryzen-5-7600-01-1200x630.webp",
+      "source": "https://www.startech.com.bd/amd-ryzen-5-7600-processor",
+      "credit": "Star Tech — product photo preview",
+      "source_title": "AMD Ryzen 5 7600 Gaming Processor Price in Bangladesh | Star Tech",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "case-antec-vx510-argb": {
+      "component_id": "case-antec-vx510-argb",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.startech.com.bd/image/cache/catalog/casing/antec/vx510-argb/vx510-argb-01-1200x630.webp",
+      "source": "https://www.startech.com.bd/antec-vx510-argb-gaming-casing",
+      "credit": "Star Tech — product photo preview",
+      "source_title": "Antec VX510 ARGB Mid Tower Gaming Casing Price in Bangladesh",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "hdd-seagate-skyhawk-2tb-3-5-surveillance": {
+      "component_id": "hdd-seagate-skyhawk-2tb-3-5-surveillance",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.startech.com.bd/image/cache/catalog/hdd/seagate/skyhawk-2tb-surveillance/skyhawk-2tb-surveillance-01-1200x630.webp",
+      "source": "https://www.startech.com.bd/seagate-skyhawk-2tb-surveillance-hdd",
+      "credit": "Star Tech — product photo preview",
+      "source_title": "Seagate Skyhawk 2TB 3.5\" Surveillance HDD Price in Bangladesh",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "hdd-seagate-skyhawk-4tb-3-5-surveillance": {
+      "component_id": "hdd-seagate-skyhawk-4tb-3-5-surveillance",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.startech.com.bd/image/cache/catalog/hdd/seagate/skyhawk-4tb-5900rpm/skyhawk-4tb-01-1200x630.webp",
+      "source": "https://www.startech.com.bd/seagate-skyhawk-4tb-surveillance-hdd",
+      "credit": "Star Tech — product photo preview",
+      "source_title": "Seagate Skyhawk 4TB 3.5\" Surveillance HDD Price in Bangladesh",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "cpu-amd-ryzen-9-9900x": {
+      "component_id": "cpu-amd-ryzen-9-9900x",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-9-9900x/ryzen-9-9950x-1200x630.webp",
+      "source": "https://www.startech.com.bd/amd-ryzen-9-9900x-gaming-processor",
+      "credit": "Star Tech — product photo preview",
+      "source_title": "AMD Ryzen 9 9900X Gaming Processor Price in Bangladesh | Star Tech",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "gpu-manli-nebula-rtx-5060-8gb": {
+      "component_id": "gpu-manli-nebula-rtx-5060-8gb",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/Manli/Manli%20Nebula%20GeForce%20RTX%205060%208GB%20GDDR7%20Graphics%20Card%20(1)-500x500.webp",
+      "source": "https://www.skyland.com.bd/manli-nebula-geforce-rtx-5060-graphics-card",
+      "credit": "Skyland — product photo preview",
+      "source_title": "Manli Nebula GeForce RTX 5060 8GB GDDR7 Graphics Card",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "ram-ocpc-xt-ii-ddr4-3200mhz-16gb": {
+      "component_id": "ram-ocpc-xt-ii-ddr4-3200mhz-16gb",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/OCPC/OCPC%20XT%20II%2016GB%20DDR4%203200MHz%20Black%20Desktop%20RAM%20with%20Heatsink%20MMX16GD432C16U%20(1)-500x500.webp",
+      "source": "https://www.skyland.com.bd/ocpc-xt-ii-ddr4-3200mhz-16gb-ram",
+      "credit": "Skyland — product photo preview",
+      "source_title": "OCPC XT II DDR4 3200MHz 16GB Desktop RAM",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "hdd-seagate-8tb-ironwolf-pro-7200-nas": {
+      "component_id": "hdd-seagate-8tb-ironwolf-pro-7200-nas",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/Seagate/seagate-8tb-ironwolf-pro-7200-rpm-512e-256mb-cache-sata-nas-hdd-st8000nt001%20(1)-500x500.webp",
+      "source": "https://www.skyland.com.bd/seagate-8tb-ironwolf-pro-7200-rpm-512e-256mb-cache-sata-nas-hdd-st8000nt001",
+      "credit": "Skyland — product photo preview",
+      "source_title": "SEAGATE 8TB IRONWOLF Pro 7200 RPM 512e 256MB Cache SATA NAS HDD",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "gpu-pny-rtx-5060-8gb-oc-fan": {
+      "component_id": "gpu-pny-rtx-5060-8gb-oc-fan",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/PNY/Untitled%20design%20(1)-500x500.webp",
+      "source": "https://www.skyland.com.bd/pny-geforce-rtx-5060-8gb-oc-dual-fan-graphics-card",
+      "credit": "Skyland — product photo preview",
+      "source_title": "PNY GeForce RTX 5060 8GB OC Dual Fan GDDR7 Graphics Card",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "cpu-amd-ryzen-5-5600gt": {
+      "component_id": "cpu-amd-ryzen-5-5600gt",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/AMD%20Processor/AMD%20Ryzen%205%205600GT%20AM4%20Processor%20with%20Radeon%20Graphics-500x500.webp",
+      "source": "https://www.skyland.com.bd/amd-ryzen-5-5600gt-am4-processor-with-radeon-graphics",
+      "credit": "Skyland — product photo preview",
+      "source_title": "AMD Ryzen 5 5600GT AM4 Processor with Radeon Graphics",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "gpu-asus-rtx-5060-8gb-oc": {
+      "component_id": "gpu-asus-rtx-5060-8gb-oc",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/ASUS/ASUS%20Dual%20GeForce%20RTX%205060%208GB%20GDDR7%20OC%20Edition%20Graphics%20Card%201-500x500.webp",
+      "source": "https://www.skyland.com.bd/asus-dual-geforce-rtx-5060-8gb-gddr7-oc-edition-graphics-card",
+      "credit": "Skyland — product photo preview",
+      "source_title": "ASUS Dual GeForce RTX 5060 8GB GDDR7 OC Edition Graphics Card",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "monitor-pc-power-pcgmx24f165b-23-8-165hz-fhd-ips": {
+      "component_id": "monitor-pc-power-pcgmx24f165b-23-8-165hz-fhd-ips",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/PC%20Power/pcgmx24f165b-500x500.webp",
+      "source": "https://www.skyland.com.bd/pc-power-pcgmx24f165b-monitor",
+      "credit": "Skyland — product photo preview",
+      "source_title": "PC Power PCGMX24F165B 23.8\" 165Hz FHD IPS Gaming Monitor",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "gpu-msi-rtx-5060-8gb-shadow-2x-oc": {
+      "component_id": "gpu-msi-rtx-5060-8gb-shadow-2x-oc",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/MSI/geforce-rtx-5060-8g-shadow-2x-oc-1-500x500-500x500.webp",
+      "source": "https://www.skyland.com.bd/msi-geforce-rtx-5060-8g-shadow-2x-oc-graphics-card",
+      "credit": "Skyland — product photo preview",
+      "source_title": "MSI GeForce RTX 5060 8G SHADOW 2X OC 8GB GDDR7 Graphics Card",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "monitor-philips-evnia-24m1n3200za-24-165hz": {
+      "component_id": "monitor-philips-evnia-24m1n3200za-24-165hz",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/Philips/Philips%20Evnia%2024M1N3200ZA%2024%20165Hz%20Gaming%20Monitor%201-500x500.webp",
+      "source": "https://www.skyland.com.bd/philips-evnia-24m1n3200za-24-inch-gaming-monitor",
+      "credit": "Skyland — product photo preview",
+      "source_title": "Philips Evnia 24M1N3200ZA 24\" 165Hz Gaming Monitor",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "ram-netac-shadow-s-16gb-ddr4-3200mhz-white": {
+      "component_id": "ram-netac-shadow-s-16gb-ddr4-3200mhz-white",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/products/2026/09/image-9c43b2-500x500.webp",
+      "source": "https://www.skyland.com.bd/netac-shadow-s-16gb-ddr4-3200mhz-desktop-ram-white",
+      "credit": "Skyland — product photo preview",
+      "source_title": "Netac Shadow S 16GB DDR4 3200MHz Desktop RAM WHITE",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "gpu-zotac-rtx-5060-twin-edge-oc-8gb": {
+      "component_id": "gpu-zotac-rtx-5060-twin-edge-oc-8gb",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/Zotac/5060%20Twin%20Edge%20OC-500x500.webp",
+      "source": "https://www.skyland.com.bd/zotac-gaming-geforce-rtx-5060-twin-edge-oc-graphics-card",
+      "credit": "Skyland — product photo preview",
+      "source_title": "ZOTAC GAMING GeForce RTX 5060 Twin Edge OC 8GB GDDR7 Graphics Card",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "motherboard-gigabyte-b650m-d3hp-ax-ddr5": {
+      "component_id": "motherboard-gigabyte-b650m-d3hp-ax-ddr5",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/Gigabyte/GIGABYTE%20B650M%20D3HP%20AX%20DDR5%20AM5%20Motherboard%20(1)-500x500.webp",
+      "source": "https://www.skyland.com.bd/gigabyte-b650m-d3hp-ax-motherboard",
+      "credit": "Skyland — product photo preview",
+      "source_title": "GIGABYTE B650M D3HP AX DDR5 AM5 Motherboard",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "motherboard-gigabyte-b650m-gaming-plus-wifi-ddr5": {
+      "component_id": "motherboard-gigabyte-b650m-gaming-plus-wifi-ddr5",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/Gigabyte/GIGABYTE%20B650M%20GAMING%20PLUS%20WIFI%20DDR5%20AM5%20Motherboard%20(1)-500x500.webp",
+      "source": "https://www.skyland.com.bd/gigabyte-b650m-gaming-plus-wifi-motherboard",
+      "credit": "Skyland — product photo preview",
+      "source_title": "GIGABYTE B650M GAMING PLUS WIFI DDR5 AM5 Motherboard",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "hdd-seagate-exos-7e10-8tb-3-5-enterprise": {
+      "component_id": "hdd-seagate-exos-7e10-8tb-3-5-enterprise",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/Seagate/Seagate%20Exos%207E10%208TB%207200RPM%203.5%20SATA%20Enterprise%20HDD-500x500.webp",
+      "source": "https://www.skyland.com.bd/seagate-exos-7e10-8tb-sata-enterprise-hdd",
+      "credit": "Skyland — product photo preview",
+      "source_title": "Seagate Exos 7E10 8TB 7200RPM 3.5 SATA Enterprise HDD",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "motherboard-msi-mag-b650m-mortar-wifi-ddr5": {
+      "component_id": "motherboard-msi-mag-b650m-mortar-wifi-ddr5",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/MSI/1024-500x500.webp",
+      "source": "https://www.skyland.com.bd/msi-mag-b650m-mortar-wifi-motherboard",
+      "credit": "Skyland — product photo preview",
+      "source_title": "MSI MAG B650M MORTAR WIFI DDR5 AMD AM5 mATX Motherboard",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "case-antec-c6-curve-air": {
+      "component_id": "case-antec-c6-curve-air",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/products/2026/09/image-577377-500x500.webp",
+      "source": "https://www.skyland.com.bd/antec-c6-curve-air-constellation-series-atx-mid-tower-gaming-casing",
+      "credit": "Skyland — product photo preview",
+      "source_title": "Antec C6 Curve Air Constellation Series ATX Mid Tower Gaming Casing",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "ram-aitc-kingsman-innovator-16gb-ddr4-3200mhz-black": {
+      "component_id": "ram-aitc-kingsman-innovator-16gb-ddr4-3200mhz-black",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/products/2026/10/image-9bb32f-500x500.webp",
+      "source": "https://www.skyland.com.bd/aitc-kingsman-innovator-16gb-ddr4-3200mhz-ram",
+      "credit": "Skyland — product photo preview",
+      "source_title": "AITC Kingsman Innovator 16GB DDR4 3200MHz Desktop RAM Black",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "psu-acer-ac1000-1000w-gold-full-modular": {
+      "component_id": "psu-acer-ac1000-1000w-gold-full-modular",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/Acer/Acer%20AC-1000%201000W%2080%20Plus%20GOLD%20Full%20Modular%20Power%20Supply%20(1)-500x500.webp",
+      "source": "https://www.skyland.com.bd/acer-ac-1000-1000w-80-plus-gold-power-supply",
+      "credit": "Skyland — product photo preview",
+      "source_title": "Acer AC1000 1000W 80 Plus GOLD Full Modular Power Supply",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "case-antec-c6-curve-argb": {
+      "component_id": "case-antec-c6-curve-argb",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/products/2026/09/c6-curve-argb-01-500x500-ab75f9-500x500.webp",
+      "source": "https://www.skyland.com.bd/antec-c6-curve-argb-constellation-series-atx-mid-tower-gaming-casing",
+      "credit": "Skyland — product photo preview",
+      "source_title": "Antec C6 Curve ARGB Constellation Series ATX Mid Tower Gaming Casing",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "psu-acer-ac550-550w-bronze-full-modular": {
+      "component_id": "psu-acer-ac550-550w-bronze-full-modular",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/Acer/Acer%20AC-550%20550W%2080%20Plus%20Bronze%20Full%20Modular%20Power%20Supply%20(4)-500x500.webp",
+      "source": "https://www.skyland.com.bd/acer-ac-550-550w-80-plus-bronze-power-supply",
+      "credit": "Skyland — product photo preview",
+      "source_title": "Acer AC550 550W 80 Plus Bronze Full Modular Power Supply",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "psu-acer-ac650w-650w-bronze-full-modular-white": {
+      "component_id": "psu-acer-ac650w-650w-bronze-full-modular-white",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/Acer/acer-emachines-ac650w-650w-full-modular-white-11733555240-500x500.webp",
+      "source": "https://www.skyland.com.bd/acer-ac650w-650w-full-modular-white-power-supply",
+      "credit": "Skyland — product photo preview",
+      "source_title": "Acer AC650W 650W 80 Plus Bronze Full Modular White Power Supply ",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "gpu-msi-rtx-3050-ventus-2x-6gb-oc": {
+      "component_id": "gpu-msi-rtx-3050-ventus-2x-6gb-oc",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/MSI/MSI%20GeForce%20RTX%203050%20VENTUS%202X%206G%20OC%20GDDR6%20Graphics%20Card%20(1)-500x500.webp",
+      "source": "https://www.skyland.com.bd/msi-geforce-rtx-3050-ventus-2x-6g-oc-graphics-card",
+      "credit": "Skyland — product photo preview",
+      "source_title": "MSI GeForce RTX 3050 VENTUS 2X 6G OC GDDR6 Graphics Card",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "cooler-antec-skeleton-240-argb-240mm-liquid": {
+      "component_id": "cooler-antec-skeleton-240-argb-240mm-liquid",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/products/2026/11/image-9233e9-500x500.webp",
+      "source": "https://www.skyland.com.bd/antec-skeleton-240-argb-240mm-aio-liquid-cpu-cooler",
+      "credit": "Skyland — product photo preview",
+      "source_title": "Antec Skeleton 240 ARGB 240mm AIO Liquid CPU Cooler",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "ssd-acer-predator-gm7000-1tb-pcie4-0-m-2": {
+      "component_id": "ssd-acer-predator-gm7000-1tb-pcie4-0-m-2",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/Acer/Acer%20Predator%20GM7000%201TB%20PCIe4.0%20M.2%20SSD%20With%20DRAM%200-500x500.webp",
+      "source": "https://www.skyland.com.bd/acer-predator-gm7000-1tb-pcie4-ssd-with-dram",
+      "credit": "Skyland — product photo preview",
+      "source_title": "Acer Predator GM7000 1TB PCIe4.0 M.2 SSD With DRAM",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "hdd-seagate-skyhawk-1tb-3-5-surveillance": {
+      "component_id": "hdd-seagate-skyhawk-1tb-3-5-surveillance",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/Seagate/seagate-skyhawk-1tb-3-5-inch-sata-5400rpm-surveillance-hdd%20(1)-500x500.webp",
+      "source": "https://www.skyland.com.bd/seagate-skyhawk-1tb-3-5-inch-sata-surveillance-hdd",
+      "credit": "Skyland — product photo preview",
+      "source_title": "Seagate SkyHawk 1TB 3.5-inch SATA Surveillance HDD",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "ssd-acer-predator-gm7000-2tb-pcie4-0-m-2": {
+      "component_id": "ssd-acer-predator-gm7000-2tb-pcie4-0-m-2",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/Acer/Acer%20Predator%20GM7000%202TB%20PCIe4.0%20M.2%20SSD%20With%20DRAM%200-500x500.webp",
+      "source": "https://www.skyland.com.bd/acer-predator-gm7000-2tb-pcie4-ssd-with-dram",
+      "credit": "Skyland — product photo preview",
+      "source_title": "Acer Predator GM7000 2TB PCIe4.0 M.2 SSD With DRAM",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "ssd-aitc-kingsman-km600-ultra-256gb-gen3-m-2-nvme": {
+      "component_id": "ssd-aitc-kingsman-km600-ultra-256gb-gen3-m-2-nvme",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/AITC/AITC%20KINGSMAN%20KM600%20ULTRA%20256GB%20PCIe%20Gen3%20M.2%20NVMe%20SSD-500x500.webp",
+      "source": "https://www.skyland.com.bd/aitc-kingsman-km600-ultra-256gb-ssd",
+      "credit": "Skyland — product photo preview",
+      "source_title": "AITC KINGSMAN KM600 ULTRA 256GB PCIe Gen3 M.2 NVMe SSD",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "motherboard-maxsun-esport-b650m-wifi6-ice-ddr5-m": {
+      "component_id": "motherboard-maxsun-esport-b650m-wifi6-ice-ddr5-m",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/Maxsun/maxsun-esport-b650m-wifi6-ice-ddr5-motherboard%20(1)-500x500.webp",
+      "source": "https://www.skyland.com.bd/maxsun-esport-b650m-wifi6-ice-ddr5-motherboard",
+      "credit": "Skyland — product photo preview",
+      "source_title": "MAXSUN eSport B650M WIFI6 ICE AM5 DDR5 AMD B650 m-ATX Motherboard",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "ssd-aitc-kingsman-km600-ultra-512gb-gen3-m-2-nvme": {
+      "component_id": "ssd-aitc-kingsman-km600-ultra-512gb-gen3-m-2-nvme",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/AITC/AITC%20KINGSMAN%20KM600%20ULTRA%20512GB%20PCIe%20Gen3%20M.2%20NVMe%20SSD%20(1)-500x500.webp",
+      "source": "https://www.skyland.com.bd/aitc-kingsman-km600-ultra-512gb-ssd",
+      "credit": "Skyland — product photo preview",
+      "source_title": "AITC KINGSMAN KM600 ULTRA 512GB PCIe Gen3 M.2 NVMe SSD",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "monitor-benq-mobiuz-ex240-23-8-fhd-165hz-ips": {
+      "component_id": "monitor-benq-mobiuz-ex240-23-8-fhd-165hz-ips",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/products/2026/09/benq-mobiuz-ex240-238-fhd-165hz-1ms-ips-gaming-monitor-price-in-bd-skyland--1--21d8e9-500x500.webp",
+      "source": "https://www.skyland.com.bd/benq-mobiuz-ex240-238-fhd-165hz-1ms-ips-gaming-monitor",
+      "credit": "Skyland — product photo preview",
+      "source_title": "BenQ MOBIUZ EX240 23.8\" FHD 165Hz 1ms IPS Gaming Monitor",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "ssd-aitc-kingsman-sk350-512gb-2-5-sata": {
+      "component_id": "ssd-aitc-kingsman-sk350-512gb-2-5-sata",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/AITC/KSSK350S1TB250%20(2)-500x500.webp",
+      "source": "https://www.skyland.com.bd/aitc-kingsman-sk350-512gb-sata-ssd",
+      "credit": "Skyland — product photo preview",
+      "source_title": "AITC KINGSMAN SK350 512GB 2.5\" SATA III SSD",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "gpu-zotac-rtx-5060-twin-edge-8gb": {
+      "component_id": "gpu-zotac-rtx-5060-twin-edge-8gb",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/ZOTAC%20GeForce%20RTX%205060%20Twin%20Edge/ZOTAC%20GeForce%20RTX%205060%20Twin%20Edge%201-600x315.webp",
+      "source": "https://www.pchouse.com.bd/zotac-geforce-rtx-5060-twin-edge-graphics-card",
+      "credit": "PC House — product photo preview",
+      "source_title": "ZOTAC GeForce RTX 5060 Twin Edge 8GB GDDR7 Graphics Card",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "hdd-seagate-ironwolf-4tb-5400rpm-nas": {
+      "component_id": "hdd-seagate-ironwolf-4tb-5400rpm-nas",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/0%20AA/Rashed/New%20Year%202023/March/01-03-23/22-600x315.webp",
+      "source": "https://www.pchouse.com.bd/seagate-ironwolf-4tb-5400rpm-sata-nas-hdd",
+      "credit": "PC House — product photo preview",
+      "source_title": "Seagate IronWolf 4TB 5400RPM SATA NAS HDD",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "cpu-intel-core-i3-10100": {
+      "component_id": "cpu-intel-core-i3-10100",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/processor/Intel/i3-10100/intel-i3-10100-processor-1-600x315.webp",
+      "source": "https://www.pchouse.com.bd/intel-i3-10100-processor",
+      "credit": "PC House — product photo preview",
+      "source_title": "Intel 10th Gen Core i3 10100 Processor",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "cpu-amd-ryzen-3-4100": {
+      "component_id": "cpu-amd-ryzen-3-4100",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/11A/076/ryzen-3-4100-processor-2-600x315.webp",
+      "source": "https://www.pchouse.com.bd/amd-ryzen-3-4100-processor",
+      "credit": "PC House — product photo preview",
+      "source_title": "AMD Ryzen 3 4100 Processor",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "case-1stplayer-fd3-white": {
+      "component_id": "case-1stplayer-fd3-white",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/1Stplayer/1stplayer-fd3-white-atx-gaming-casing-600x315.webp",
+      "source": "https://www.pchouse.com.bd/1stplayer-fd3-white-atx-gaming-casing",
+      "credit": "PC House — product photo preview",
+      "source_title": "1STPLAYER FD3 White ATX Gaming Casing",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "cpu-intel-core-i3-12100": {
+      "component_id": "cpu-intel-core-i3-12100",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/11A/111/intel-core-i3-12100-12th-gen-alder-lake-processor-1-600x315.webp",
+      "source": "https://www.pchouse.com.bd/intel-core-i3-12100-12th-gen-alder-lake-processor",
+      "credit": "PC House — product photo preview",
+      "source_title": "Intel Core i3-12100 12th Gen Alder Lake Processor",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "monitor-viewsonic-vx2428-24-180hz-ips-fhd": {
+      "component_id": "monitor-viewsonic-vx2428-24-180hz-ips-fhd",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/ViewSonic/vx2428-01-500x500-600x315.webp",
+      "source": "https://www.pchouse.com.bd/viewsonic-vx2428-24-inch-180hz-ips-fhd-gaming-monitor",
+      "credit": "PC House — product photo preview",
+      "source_title": "ViewSonic VX2428 24 inch 180Hz IPS FHD Gaming Monitor",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "case-1stplayer-rainbow-rb-3": {
+      "component_id": "case-1stplayer-rainbow-rb-3",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/0%20AA/Rashed/New%20Year%202023/February/23-02-23/9-600x315.webp",
+      "source": "https://www.pchouse.com.bd/1st-player-rainbow-series-rb-3-gaming-case",
+      "credit": "PC House — product photo preview",
+      "source_title": "1STPLAYER Rainbow Series RB-3 ATX Gaming Case",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "ssd-netac-n930es-128gb-m-2-nvme": {
+      "component_id": "ssd-netac-n930es-128gb-m-2-nvme",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/Netac/n930es-01-500x500-600x315.webp",
+      "source": "https://www.pchouse.com.bd/netac-n930es-128gb-m.2-nvme-pcie-2242-ssd",
+      "credit": "PC House — product photo preview",
+      "source_title": "Netac N930ES 128GB M.2 NVMe PCIe 2242 SSD",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "case-acer-v920b-micro": {
+      "component_id": "case-acer-v920b-micro",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/Acer/v920b-02-500x500-600x315.webp",
+      "source": "https://www.pchouse.com.bd/acer-v920b-mid-tower-micro-atx-gaming-casing",
+      "credit": "PC House — product photo preview",
+      "source_title": "Acer V920B Mid-Tower Micro ATX Gaming Casing",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "ssd-oscoo-on901-512gb-nvme-m-2": {
+      "component_id": "ssd-oscoo-on901-512gb-nvme-m-2",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/OSCOO/OSCOO-ON901-2-600x315.webp",
+      "source": "https://www.pchouse.com.bd/oscoo-on901-512gb",
+      "credit": "PC House — product photo preview",
+      "source_title": "OSCOO ON901 512GB PCIe NVMe M.2 SSD",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "monitor-aoc-27g4-27-ips-180hz": {
+      "component_id": "monitor-aoc-27g4-27-ips-180hz",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/AOC/AOC-27G4-IPS-180Hz-Gaming-Monitor-600x315.webp",
+      "source": "https://www.pchouse.com.bd/aoc-27g4-27-ips-180hz-gaming-monitor",
+      "credit": "PC House — product photo preview",
+      "source_title": "AOC 27G4 27\" IPS 180Hz Gaming Monitor",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "case-antec-nx270-rgb-tg": {
+      "component_id": "case-antec-nx270-rgb-tg",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/0%20AA/Rashed/New%20Year%202023/February/10-02-23/13-600x315.webp",
+      "source": "https://www.pchouse.com.bd/antec-nx270-rgb-tg-mid-tower-gaming-case",
+      "credit": "PC House — product photo preview",
+      "source_title": "Antec NX270 RGB TG Mid Tower Gaming Case",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "cpu-intel-pentium-gold-g6400": {
+      "component_id": "cpu-intel-pentium-gold-g6400",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/AA%20new%20Products/107/210/g6400-500x500-600x315.webp",
+      "source": "https://www.pchouse.com.bd/intel-pentium-gold-g6400-processor",
+      "credit": "PC House — product photo preview",
+      "source_title": "Intel Pentium Gold G6400 10th gen Coffee Lake Processor",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "hdd-seagate-ironwolf-8tb": {
+      "component_id": "hdd-seagate-ironwolf-8tb",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/Seagate%20IronWolf%208TB/Seagate%20IronWolf%208TB%201-600x315.webp",
+      "source": "https://www.pchouse.com.bd/ironwolf-8tb-internal-sata-hdd",
+      "credit": "PC House — product photo preview",
+      "source_title": "Seagate IronWolf 8TB Internal SATA Hard Drive",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "gpu-msi-rtx-5060-ti-16gb-shadow-2x-oc-plus": {
+      "component_id": "gpu-msi-rtx-5060-ti-16gb-shadow-2x-oc-plus",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/MSI%20GeForce%20RTX%205060%20Ti%2016G%20SHADOW%202X%20OC%20PLUS/MSI%20GeForce%20RTX%205060%20Ti%2016G%20SHADOW%202X%20OC%20PLUS%201-600x315.webp",
+      "source": "https://www.pchouse.com.bd/msi-geforce-rtx-5060-ti-16g-shadow-2x-oc-plus-graphics-card",
+      "credit": "PC House — product photo preview",
+      "source_title": "MSI GeForce RTX 5060 Ti 16G SHADOW 2X OC PLUS 16GB GDDR7 Graphics Card",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "hdd-seagate-skyhawk-1tb-surveillance": {
+      "component_id": "hdd-seagate-skyhawk-1tb-surveillance",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/pc-component/internal%20hdd/seagate/102/seagate-skyhawk-1tb-hdd-500x500-600x315.webp",
+      "source": "https://www.pchouse.com.bd/seagate-skyhawk-1tb-surveillance-hdd",
+      "credit": "PC House — product photo preview",
+      "source_title": "Seagate SkyHawk 1TB 5900 RPM Surveillance Hard Drive",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "gpu-pny-rtx-5060-ti-16gb-fan": {
+      "component_id": "gpu-pny-rtx-5060-ti-16gb-fan",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/product-upload/1791526764733-0-PNY-GeForce-RTX-5060-Ti-16GB-Dual-Fan-GDDR7-Graphics-Card-PC-House-BD-600x315.webp",
+      "source": "https://www.pchouse.com.bd/pny-geforce-rtx-5060-ti-16gb-dual-fan-graphics-card",
+      "credit": "PC House — product photo preview",
+      "source_title": "PNY GeForce RTX 5060 Ti 16GB Dual Fan GDDR7 Graphics Card",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "hdd-seagate-skyhawk-4tb-surveillance": {
+      "component_id": "hdd-seagate-skyhawk-4tb-surveillance",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/Seagate%20SkyHawk%204TB/Seagate%20SkyHawk%204TB%201-600x315.webp",
+      "source": "https://www.pchouse.com.bd/seagate-skyhawk-4tb-hard-drive",
+      "credit": "PC House — product photo preview",
+      "source_title": "Seagate SkyHawk 4TB Surveillance Hard Drive",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "case-carbono-cg192xg-black": {
+      "component_id": "case-carbono-cg192xg-black",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/CARBONO/234.jpg-550x550.jpg-600x315.webp",
+      "source": "https://www.pchouse.com.bd/carbono-cg192xg-atx-gaming-case-black",
+      "credit": "PC House — product photo preview",
+      "source_title": "Carbono CG192XG ATX Gaming Case Black",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "cpu-intel-core-i5-10500": {
+      "component_id": "cpu-intel-core-i5-10500",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/pc-component/processor/intel/115/i5-10400-1-500x500-600x315.webp",
+      "source": "https://www.pchouse.com.bd/intel-core-i5-10500-processor",
+      "credit": "PC House — product photo preview",
+      "source_title": "Intel 10th Gen Core i5-10500 Processor",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "hdd-seagate-skyhawk-ai-8tb-3-5-surveillance": {
+      "component_id": "hdd-seagate-skyhawk-ai-8tb-3-5-surveillance",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/Seagate%20SkyHawk%20AI%208TB/Seagate%20SkyHawk%20AI%208TB%201-600x315.webp",
+      "source": "https://www.pchouse.com.bd/seagate-skyhawk-ai-8tb-surveillance-hdd",
+      "credit": "PC House — product photo preview",
+      "source_title": "Seagate SkyHawk AI 8TB 3.5 Inch SATA 7200RPM Surveillance HDD",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "hdd-toshiba-1tb-7200": {
+      "component_id": "hdd-toshiba-1tb-7200",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/Toshiba%201TB%207200/Toshiba%201TB%207200%201-600x315.webp",
+      "source": "https://www.pchouse.com.bd/toshiba-1tb-sata-hard-disk-1",
+      "credit": "PC House — product photo preview",
+      "source_title": "Toshiba 1TB 7200 RPM SATA Hard Disk",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "gpu-asus-rx-9060-xt-16gb": {
+      "component_id": "gpu-asus-rx-9060-xt-16gb",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/product-upload/1791610518300-5-ASUS-Dual-Radeon-RX-9060-XT-16GB-GDDR6-Graphics-Card-PC-House-BD-600x315.webp",
+      "source": "https://www.pchouse.com.bd/asus-dual-radeon-rx-9060-xt-16gb-gddr6-graphics-card",
+      "credit": "PC House — product photo preview",
+      "source_title": "ASUS Dual Radeon RX 9060 XT 16GB GDDR6 Graphics Card",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "gpu-asus-rx-9060-xt-16gb-white": {
+      "component_id": "gpu-asus-rx-9060-xt-16gb-white",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/product-upload/1791457681898-0-ASUS-Dual-Radeon-RX-9060-XT-16GB-GDDR6-White-Edition-Graphics-Card-PC-House-BD-600x315.webp",
+      "source": "https://www.pchouse.com.bd/asus-dual-radeon-rx-9060-xt-16gb-white-edition-graphics-card",
+      "credit": "PC House — product photo preview",
+      "source_title": "ASUS Dual Radeon RX 9060 XT 16GB GDDR6 White Edition Graphics Card",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "hdd-toshiba-p300-1tb-3-5": {
+      "component_id": "hdd-toshiba-p300-1tb-3-5",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/11A/145/toshiba-p300-1tb-internal-hard-drive-600x315.webp",
+      "source": "https://www.pchouse.com.bd/toshiba-p300-1tb-internal-hard-drive",
+      "credit": "PC House — product photo preview",
+      "source_title": "TOSHIBA P300 1TB 3.5 INCH 7200RPM SATA HARD DRIVE",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "gpu-asus-prime-rx-9060xt-16gb-oc": {
+      "component_id": "gpu-asus-prime-rx-9060xt-16gb-oc",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/product-images/asus-prime-radeon-rx-9060xt-16g-oc-16gb-pc-house-bd-600x315.webp",
+      "source": "https://www.pchouse.com.bd/asus-prime-radeon-rx-9060-xt-16gb-oc-graphics-card",
+      "credit": "PC House — product photo preview",
+      "source_title": "ASUS PRIME Radeon RX 9060XT 16G OC 16GB GDDR6 Graphics Card",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact product page/title matched."
+    },
+    "cpu-amd-ryzen-5-8500g": {
+      "component_id": "cpu-amd-ryzen-5-8500g",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/AMD/amd-ryzen-5-8500g-processor-with-radeon-graphics-skylandbd-500x500.webp",
+      "source": "https://www.skyland.com.bd/amd-ryzen-5-8500g-processor-with-radeon-graphics",
+      "credit": "Skyland — product photo preview",
+      "source_title": "AMD Ryzen 5 8500G Processor with Radeon Graphics",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact model title checked."
+    },
+    "cpu-amd-ryzen-5-5500": {
+      "component_id": "cpu-amd-ryzen-5-5500",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.startech.com.bd/image/cache/catalog/processor/amd/amd-ryzen-5-5500/amd-ryzen-5-5500-01-1200x630.jpg",
+      "source": "https://www.startech.com.bd/amd-ryzen-5-5500-processor",
+      "credit": "Star Tech — product photo preview",
+      "source_title": "AMD Ryzen 5 5500 Processor Price in Bangladesh | Star Tech",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact model title checked."
+    },
+    "cpu-amd-ryzen-5-7500f": {
+      "component_id": "cpu-amd-ryzen-5-7500f",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.pchouse.com.bd/image/cache/catalog/AMD/ryzen-5-7600-01-500x500-600x315.webp",
+      "source": "https://www.pchouse.com.bd/amd-ryzen-5-7500f-processor",
+      "credit": "PC House — product photo preview",
+      "source_title": "AMD Ryzen 5 7500F Processor",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact model title checked."
+    },
+    "cpu-amd-ryzen-7-5700g": {
+      "component_id": "cpu-amd-ryzen-7-5700g",
+      "approved": true,
+      "source_type": "seller",
+      "url": "https://www.skyland.com.bd/image/cache/catalog/AMD/amd-ryzen-7-5700g-processor-with-radeon-graphics-skylandbd%20(4)-500x500-500x500.webp",
+      "source": "https://www.skyland.com.bd/amd-ryzen-7-5700g-processor-with-radeon-graphics",
+      "credit": "Skyland — product photo preview",
+      "source_title": "AMD Ryzen 7 5700G Processor with Radeon Graphics",
+      "changes": "Seller-hosted public preview; no reuse license asserted; exact model title checked."
+    },
+    "hdd-seagate-skyhawk-2tb-surveillance": {
+      "component_id": "hdd-seagate-skyhawk-2tb-surveillance",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FHDD%2FToshiba%2Fseagate-skyhawk-2tb-35-inch-sata-5400rpm-11765016802_agXDmGM5q.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/p/seagate-skyhawk-2tb-35-surveillance-hard-drive-st2000vx017st2000vx016",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/p/seagate-skyhawk-2tb-35-surveillance-hard-drive-st2000vx017st2000vx016",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/hdd-seagate-skyhawk-2tb-surveillance.webp"
+    },
+    "hdd-toshiba-p300-2tb": {
+      "component_id": "hdd-toshiba-p300-2tb",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FHDD%2FToshiba%2Ftoshiba-p300-2tb-35-inch-sata-7200rpm-desktop-31723107944_KWdrKmkhc.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/p/toshiba-p300-2tb-35-inch-sata-7200rpm-desktop-hdd",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/p/toshiba-p300-2tb-35-inch-sata-7200rpm-desktop-hdd",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/hdd-toshiba-p300-2tb.webp"
+    },
+    "hdd-toshiba-s300-4tb-surveillance": {
+      "component_id": "hdd-toshiba-s300-4tb-surveillance",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FHDD%2FToshiba%2Ftoshiba-5400rpm-s300-4tb-surveillance-hard-disk-11762495131_sTCDSh1Xl.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/p/toshiba-s300-4tb-35-surveillance-hard-drive",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/p/toshiba-s300-4tb-35-surveillance-hard-drive",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/hdd-toshiba-s300-4tb-surveillance.webp"
+    },
+    "motherboard-msi-b550m-a-pro": {
+      "component_id": "motherboard-msi-b550m-a-pro",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FMotherboard%2FMSI%2Fmsi-b550m-a-pro-ddr4-amd-am4-socket-11611915858_K7mtkLQD3.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/p/msi-b550m-a-pro-ddr4-amd-am4-micro-atx-motherboard",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/p/msi-b550m-a-pro-ddr4-amd-am4-micro-atx-motherboard",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/motherboard-msi-b550m-a-pro.webp"
+    },
+    "motherboard-msi-pro-b650m-e": {
+      "component_id": "motherboard-msi-pro-b650m-e",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FMotherboard%2FMSI%2Fpro-b650m-e-001-500x500_05mEYEo5x.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/p/msi-pro-b650m-e-am5-matx-motherboard",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/p/msi-pro-b650m-e-am5-matx-motherboard",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/motherboard-msi-pro-b650m-e.webp"
+    },
+    "motherboard-msi-b550m-pro-vdh": {
+      "component_id": "motherboard-msi-b550m-pro-vdh",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FMotherboard%2FMSI%2Fmsi-b550m-pro-vdh-amd-11634809544_Vy1UewKgV.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/c/msi-motherboard",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/c/msi-motherboard",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/motherboard-msi-b550m-pro-vdh.webp"
+    },
+    "motherboard-msi-pro-b650m-p": {
+      "component_id": "motherboard-msi-pro-b650m-p",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FMotherboard%2FMSI%2Fmsi-pro-b650m-p-ddr5-amd-51776338843_igrTwSyb_.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/c/msi-motherboard",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/c/msi-motherboard",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/motherboard-msi-pro-b650m-p.webp"
+    },
+    "motherboard-msi-b650m-gaming-wifi-ddr5": {
+      "component_id": "motherboard-msi-b650m-gaming-wifi-ddr5",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FMotherboard%2FMSI%2Fmsi-b650m-gaming-wi-fi-6e-amd-am5-51776416611_0cQrPBe-t.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/c/msi-motherboard",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/c/msi-motherboard",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/motherboard-msi-b650m-gaming-wifi-ddr5.webp"
+    },
+    "motherboard-gigabyte-b550m-k": {
+      "component_id": "motherboard-gigabyte-b550m-k",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FMotherboard%2FGigabyte%2Fgigabyte-b550m-k-ddr4-amd-41776339328_LXnZBLHKR.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/c/gigabyte-motherboard",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/c/gigabyte-motherboard",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/motherboard-gigabyte-b550m-k.webp"
+    },
+    "motherboard-gigabyte-b550m-ds3h-r2": {
+      "component_id": "motherboard-gigabyte-b550m-ds3h-r2",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FMotherboard%2FGigabyte%2Fgigabyte-b550m-ds3h-r2-ddr4-amd-11778048571_OM4zwZ_b2n.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/c/gigabyte-motherboard",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/c/gigabyte-motherboard",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/motherboard-gigabyte-b550m-ds3h-r2.webp"
+    },
+    "motherboard-gigabyte-b760m-h-ddr4": {
+      "component_id": "motherboard-gigabyte-b760m-h-ddr4",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FMotherboard%2FGigabyte%2Fgigabyte-b760m-h-ddr4-12th13th-gen-intel-lga1700-51776335568_4VGSy_ST_.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/c/gigabyte-motherboard",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/c/gigabyte-motherboard",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/motherboard-gigabyte-b760m-h-ddr4.webp"
+    },
+    "motherboard-gigabyte-b650m-s2h-ddr5": {
+      "component_id": "motherboard-gigabyte-b650m-s2h-ddr5",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FMotherboard%2FGigabyte%2Fgigabyte-b650m-s2h-ddr5-amd-31697283859_Y6G8y4MFu.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/c/gigabyte-motherboard",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/c/gigabyte-motherboard",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/motherboard-gigabyte-b650m-s2h-ddr5.webp"
+    },
+    "motherboard-gigabyte-b650m-k-ddr5": {
+      "component_id": "motherboard-gigabyte-b650m-k-ddr5",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FMotherboard%2FGigabyte%2Fgigabyte-b650m-k-ddr5-amd-41776341929_FuH9F7L1G.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/c/gigabyte-motherboard",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/c/gigabyte-motherboard",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/motherboard-gigabyte-b650m-k-ddr5.webp"
+    },
+    "motherboard-asus-prime-b550m-k-argb": {
+      "component_id": "motherboard-asus-prime-b550m-k-argb",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FMotherboard%2FASUS%2Fprime-b550m-k-argb-01-500x500_8DjXLvd8D.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/c/asus-motherboard",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/c/asus-motherboard",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/motherboard-asus-prime-b550m-k-argb.webp"
+    },
+    "motherboard-asus-prime-b650m-f": {
+      "component_id": "motherboard-asus-prime-b650m-f",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FMotherboard%2FASUS%2Fasus-prime-b650m-f-ddr5-amd-11726141399_njLHcgSBK.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/c/asus-motherboard",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/c/asus-motherboard",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/motherboard-asus-prime-b650m-f.webp"
+    },
+    "motherboard-asus-prime-a520m-r": {
+      "component_id": "motherboard-asus-prime-a520m-r",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FMotherboard%2FASUS%2Fasus-prime-a520m-r-ddr4-amd-am4-socket-11753966826_oYv34Tsfl.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/c/asus-motherboard",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/c/asus-motherboard",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/motherboard-asus-prime-a520m-r.webp"
+    },
+    "motherboard-asus-prime-h610m-f-d4-r2-0": {
+      "component_id": "motherboard-asus-prime-h610m-f-d4-r2-0",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FMotherboard%2FASUS%2Fasus-prime-h610m-f-d4-r20-ddr4-intel-61776337510_c_hDIoAzH.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/c/asus-motherboard",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/c/asus-motherboard",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/motherboard-asus-prime-h610m-f-d4-r2-0.webp"
+    },
+    "motherboard-asus-prime-a620m-k": {
+      "component_id": "motherboard-asus-prime-a620m-k",
+      "approved": true,
+      "url": "https://fourstarit.com.bd/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Ffourstarit%2Fwebsite%2FPC_Component%2FMotherboard%2FASUS%2Fasus-prime-a620m-k-ddr5-amd-am5-socket-61777697070_LM7FPrf1c.webp&w=1080&q=75",
+      "source": "https://fourstarit.com.bd/c/asus-motherboard",
+      "credit": "Four Star IT — shop product photo",
+      "license": "https://fourstarit.com.bd/c/asus-motherboard",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/motherboard-asus-prime-a620m-k.webp"
+    },
+    "psu-thermaltake-litepower-550w-non": {
+      "component_id": "psu-thermaltake-litepower-550w-non",
+      "approved": true,
+      "url": "https://www.onixbd.com/image/catalog/Power%20Supply/550W/thermaltake-litepower-550w-non-modular-power-supply.jpg",
+      "source": "https://www.onixbd.com/thermaltake",
+      "credit": "Onix Computers — shop product photo",
+      "license": "https://www.onixbd.com/thermaltake",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/psu-thermaltake-litepower-550w-non.webp"
+    },
+    "psu-thermaltake-litepower-450w-non": {
+      "component_id": "psu-thermaltake-litepower-450w-non",
+      "approved": true,
+      "url": "https://www.onixbd.com/image/catalog/powersupply/thermaltake/w0423re/thermaltake-w0423re-litepower-black-450w-non-modular-power-supply.jpg",
+      "source": "https://www.onixbd.com/thermaltake",
+      "credit": "Onix Computers — shop product photo",
+      "license": "https://www.onixbd.com/thermaltake",
+      "changes": "Shop product photo converted to WebP; attribution and product link kept, no watermark removed",
+      "local_url": "assets/products/psu-thermaltake-litepower-450w-non.webp"
     }
   }
 }

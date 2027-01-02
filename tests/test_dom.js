@@ -45,7 +45,11 @@ for(const f of ['js/config.js','js/core.js','js/intelligence.js','js/app.js'])w.
  assert.ok($('#filter-sheet').hidden);assert.ok(!$('#list-empty').hidden===false||$('#list').children.length>0);
  const build=$('#list [data-add]:not([disabled])');assert.ok(build);build.click();assert.equal($('#view-build').hidden,false);assert.ok($('#build-totals').textContent.includes('Cheapest mix'));
  $('#build-name').value='Test build';$('#save-build').click();assert.equal(JSON.parse(w.localStorage.getItem('pcbuilder-v2-builds')).length,1);
- $('#theme-toggle').click();assert.equal(d.documentElement.dataset.theme,'dark');
+ assert.equal(d.documentElement.dataset.theme,'atelier');
+ const theme=$('#theme-select');theme.value='marketplace';theme.dispatchEvent(new w.Event('change',{bubbles:true}));
+ assert.equal(d.documentElement.dataset.theme,'marketplace');assert.equal(JSON.parse(w.localStorage.getItem('pcbuilder-v2-theme')),'marketplace');
+ assert.equal(theme.options.length,2);assert.ok($('#hero-photo').src.includes('marketplace.webp'));
+ theme.value='atelier';theme.dispatchEvent(new w.Event('change',{bubbles:true}));assert.equal(d.documentElement.dataset.theme,'atelier');
  assert.equal(errors.length,0,errors.map(x=>x.message).join('\n'));console.log('DOM flow passed: boot, search/image, details/history, save/target, compare, filter, build, save build, theme.');
  dom.window.close();
 })().catch(e=>{console.error(e,errors.map(x=>x.stack));dom.window.close();process.exitCode=1});

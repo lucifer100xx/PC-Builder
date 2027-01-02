@@ -1,9 +1,10 @@
 /* PC Builder service worker — offline basics.
    App shell: cache-first. data/*.json: network-first (fresh prices),
    falling back to the last cached copy offline. Bump VERSION on shell changes. */
-const VERSION = 'pcbuilder-v2.2-bundle-pictures';
-const SHELL = ['./', 'index.html', 'css/style.css', 'css/intelligence.css', 'js/core.js', 'js/intelligence.js', 'js/app.js',
-  'js/config.js', 'manifest.webmanifest', 'assets/icon.svg'];
+const VERSION = 'pcbuilder-v2.3-designs';
+const SHELL = ['./', 'index.html', 'css/style.css', 'css/intelligence.css', 'css/designs.css', 'js/core.js', 'js/intelligence.js', 'js/app.js',
+  'js/config.js', 'manifest.webmanifest', 'assets/icon.svg', 'assets/design/atelier.webp', 'assets/design/marketplace.webp',
+  ...['cpu','gpu','motherboard','ram','ssd','psu','case','cooler','monitor','hdd'].map(cat=>'assets/design/categories/'+cat+'.webp')];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
